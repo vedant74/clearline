@@ -6,18 +6,18 @@ PAGES = [
 dict(
 slug="remove-bg-alternative",
 title="remove.bg Alternative: Free, Full-Res, No Upload | Peelo",
-og_title="remove.bg is closing on 1 Dec 2026. A free alternative that never uploads",
-description="remove.bg's standalone service ends 1 Dec 2026. Compare Peelo, Canva and Photoroom on price, signup, uploads and quality, and how to switch.",
+og_title="remove.bg closed on 1 Dec 2026. A free alternative that never uploads",
+description="remove.bg's standalone service ended 1 Dec 2026. Compare Peelo, Canva and Photoroom on price, signup, uploads and quality, and how to switch.",
 crumb="remove.bg alternative",
 h1="A free remove.bg alternative that never uploads your photos",
-lede="remove.bg's own pricing page says its standalone service ends on <strong>1 December 2026</strong> and moves into Canva. If you used it for quick cutouts, here's an honest look at your options, including where this free tool is weaker.",
+lede="remove.bg's own pricing page said its standalone service would end on <strong>1 December 2026</strong> and move into Canva. If you used it for quick cutouts, here's an honest look at your options, including where this free tool is weaker.",
 cta=dict(href="", label="Remove a background now", note="Free, full resolution, no account. The AI runs in your browser."),
 body="""
 <h2>What's happening with remove.bg</h2>
-<p>remove.bg's pricing page states that the standalone remove.bg service ends on 1 December 2026 and that background removal moves into Canva. For anything that affects your account, like remaining credits, refunds, invoices or the API, read remove.bg's own notice and FAQ and act before the cutoff. Photoroom's summary of that FAQ reports that unused pay-as-you-go credits expire on 1 December and invoices can't be downloaded afterwards; our <a href="../remove-bg-shutting-down/">shutdown checklist</a> has the details.</p>
-<p>If you only need to cut a subject out of a photo now and then, you don't have to pick a new subscription today. Most people fall into one of three groups:</p>
+<p>remove.bg's pricing page stated that the standalone remove.bg service would end on 1 December 2026 and that background removal would move into Canva. Photoroom's summary of remove.bg's FAQ reports that unused pay-as-you-go credits expired on 1 December and invoices can't be downloaded afterwards; our <a href="../remove-bg-shutting-down/">shutdown page</a> has the details.</p>
+<p>If you only need to cut a subject out of a photo now and then, you don't need a new subscription. Most people fall into one of three groups:</p>
 <ul>
-<li><strong>Already on Canva Pro or Teams:</strong> use Canva's Background Remover. It's included with paid plans, and it's where remove.bg is going.</li>
+<li><strong>Already on Canva Pro or Teams:</strong> use Canva's Background Remover. It's included with paid plans, and it's where remove.bg went.</li>
 <li><strong>Doing product photos in volume:</strong> look at Photoroom or another tool with batch editing. Check its current pricing for full-resolution exports.</li>
 <li><strong>Doing the occasional cutout, or needing privacy:</strong> use a free in-browser tool like Peelo. Nothing is uploaded and there's no account.</li>
 </ul>
@@ -25,7 +25,7 @@ body="""
 <h2>Side-by-side comparison</h2>
 <div class="table-wrap">
 <table class="compare-table">
-<thead><tr><th></th><th>Peelo</th><th>remove.bg (until 1 Dec 2026)</th><th>Canva Background Remover</th><th>Photoroom</th></tr></thead>
+<thead><tr><th></th><th>Peelo</th><th>remove.bg (closed 1 Dec 2026)</th><th>Canva Background Remover</th><th>Photoroom</th></tr></thead>
 <tbody>
 <tr><th>Full-resolution download</th><td>Free (up to 16 MP)</td><td>Credits or subscription</td><td>Included with paid Canva plans</td><td>Paid plan for full quality; the free plan has limits</td></tr>
 <tr><th>Account needed</th><td>No</td><td>Yes, for HD</td><td>Yes</td><td>Yes, for most features</td></tr>
@@ -53,7 +53,6 @@ body="""
 """,
 steps_title="How to switch in two minutes",
 steps=[
-"<strong>Save what you need from remove.bg first.</strong> Download past results and invoices before 1 December 2026, and read its notice about your credits or plan.",
 "<strong>Open <a href=\"../\">Peelo</a></strong> and drop in a photo you'd normally have sent to remove.bg. The first run downloads the AI model once (about 91 MB). After that it loads from your browser cache.",
 "<strong>Check the edges</strong> with the before/after slider. If something's off, switch to <em>Refine edges</em> and use Erase or Restore.",
 "<strong>Choose the output:</strong> transparent PNG, or JPG on white or any colour. For listings, use <em>Marketplace photo</em>.",
@@ -61,14 +60,14 @@ steps=[
 "<strong>Optional:</strong> install Peelo from your browser's menu (\"Install app\" or \"Add to Home Screen\") so it's one tap away and works offline.",
 ],
 faqs=[
-("When does remove.bg shut down?", "remove.bg's pricing page says its standalone service ends on 1 December 2026 and moves into Canva. Check remove.bg's own notice for details about credits, plans and the API."),
+("When did remove.bg shut down?", "remove.bg's pricing page said its standalone service would end on 1 December 2026 and move into Canva. See our shutdown page for what was reported about credits, plans and the API."),
 ("Is Peelo really free at full resolution?", "Yes. Single images download free at the original resolution, up to 16 megapixels, with no account, credits or watermark. Processing happens on your device, so there's no server cost to pass on. Batch mode is free for 3 photos at a time; Batch Pro ($19 once) handles up to 200 per run."),
 ("Is the quality as good as remove.bg?", "For most photos it's close. Peelo runs a high-resolution open-source model (IS-Net) on your device and automatically removes leftover background text and specks. Large server models can still do better on very fine hair, glass and crowded scenes; the erase and restore brush fixes what's left."),
 ("Do I need a Canva account to keep removing backgrounds?", "Only if you want to use Canva's tool. Canva's help centre says its Background Remover is included with paid plans. Peelo is independent and needs no account."),
-("Does Peelo have an API?", "No. Peelo is a browser tool. If you used remove.bg's API, read remove.bg's notice for its recommended path."),
+("Does Peelo have an API?", "No. Peelo is a browser tool. If you used remove.bg's API, Photoroom's summary of remove.bg's FAQ says API access moves to Leonardo.ai."),
 ],
 sources=[
-("remove.bg pricing page (shutdown notice)", "https://www.remove.bg/pricing", "states the standalone service ends 1 December 2026 and moves to Canva"),
+("remove.bg pricing page (shutdown notice)", "https://www.remove.bg/pricing", "stated the standalone service would end 1 December 2026 and move to Canva"),
 ("Canva Help: Background Remover", "https://www.canva.cn/en/help/background-remover-cn/", "“Background Remover is included with paid plans.”"),
 ("Photoroom: remove.bg shutting down (29 Oct 2026)", "https://www.photoroom.com/blog/remove-bg-shutting-down", "competitor's summary of remove.bg's FAQ: credits expire 1 Dec, invoices not downloadable afterwards"),
 ("Photoroom background remover: free vs Pro (Closo, 2026)", "https://closo.co/blogs/beginner-guides-how-tos/photoroom-background-remover", "third-party summary of free-plan export limits and Pro batch mode; confirm on photoroom.com"),

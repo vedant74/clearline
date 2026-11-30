@@ -1,30 +1,30 @@
 NEW_PAGES = [
 dict(
 slug="remove-bg-shutting-down",
-title="remove.bg Is Shutting Down Dec 1, 2026: What to Do Now",
-og_title="remove.bg's website closes 1 Dec 2026. What to save and what to use next",
-description="remove.bg's standalone website closes on 1 December 2026 and moves to Canva. What to save before then, and free options for removing backgrounds after.",
-crumb="remove.bg shutting down",
-h1="remove.bg is shutting down on 1 December 2026: what to do now",
-lede="remove.bg's own pricing page says the standalone website will no longer be available from <strong>1 December 2026 at 9:00am CET</strong>, and that background removal is moving to Canva. Here's a short checklist so nothing gets lost, and what you can use afterwards.",
+title="remove.bg Shut Down on Dec 1, 2026: What to Use Now",
+og_title="remove.bg's website closed on 1 Dec 2026. What to use now",
+description="remove.bg's standalone website closed on 1 December 2026 and moved to Canva. Free ways to remove backgrounds now, and what happened to credits.",
+crumb="remove.bg shut down",
+h1="remove.bg shut down on 1 December 2026: what to use now",
+lede="remove.bg's own pricing page said the standalone website would no longer be available from <strong>1 December 2026 at 9:00am CET</strong>, and that background removal was moving to Canva. Here's what that means for credits and invoices, and what you can use now.",
 cta=dict(href="", label="Try a free remove.bg replacement", note="Peelo: full-resolution cutouts, no account, nothing uploaded."),
 body="""
 <h2>What we actually know</h2>
-<p>remove.bg's pricing page says the standalone remove.bg website will no longer be available from 1 December 2026 at 9:00am CET, and that background removal is moving into Canva.</p>
-<p>Photoroom's write-up of the shutdown (29 October 2026), which cites remove.bg's FAQ, adds the account details. We couldn't open that FAQ ourselves, so treat these as reported and confirm them in your remove.bg account:</p>
+<p>remove.bg's pricing page said the standalone remove.bg website would no longer be available from 1 December 2026 at 9:00am CET, and that background removal was moving into Canva.</p>
+<p>Photoroom's write-up of the shutdown (29 October 2026), which cites remove.bg's FAQ, adds the account details. We couldn't open that FAQ ourselves, so treat these as reported:</p>
 <ul>
-<li><strong>Unused pay-as-you-go credits expire on 1 December.</strong> Use them before then.</li>
-<li><strong>Subscriptions end on 1 December.</strong> Annual plans get a pro-rata refund for unused time, to the original payment method. Monthly renewals on or after 1 November are free.</li>
-<li><strong>Invoices and usage reports can't be downloaded afterwards.</strong></li>
-<li><strong>The self-serve API stops at the same time,</strong> and API access moves to Leonardo.ai (also owned by Canva). The Photoshop plugin and other integrations are discontinued too.</li>
+<li><strong>Unused pay-as-you-go credits expired on 1 December.</strong></li>
+<li><strong>Subscriptions ended on 1 December.</strong> Annual plans get a pro-rata refund for unused time, to the original payment method. Monthly renewals on or after 1 November were free.</li>
+<li><strong>Invoices and usage reports can't be downloaded after the shutdown.</strong></li>
+<li><strong>The self-serve API stopped at the same time,</strong> and API access moves to Leonardo.ai (also owned by Canva). The Photoshop plugin and other integrations were discontinued too.</li>
 </ul>
 <p>Plenty of articles go further and predict what Canva will charge or which features disappear. That isn't confirmed, so we've left it out.</p>
 
-<h2>Before 1 December: a five-minute checklist</h2>
+<h2>If you used remove.bg: a short checklist</h2>
 <ul>
-<li><strong>Download anything you still need.</strong> Past results, edited images and especially <strong>invoices or receipts</strong> for your accounting. Once the website is gone you may not be able to get them.</li>
-<li><strong>Check your credits and plan.</strong> If you have unused credits or a subscription, read remove.bg's notice about what happens to them, and contact their support before the cutoff if anything's unclear.</li>
-<li><strong>Find your automations.</strong> If a plugin, script, Zapier step or shop integration calls remove.bg, note where it is so it doesn't fail silently on 2 December.</li>
+<li><strong>Look for invoices you already have.</strong> Check your email for remove.bg receipts; per Photoroom's summary, they can't be downloaded from the site any more. Contact remove.bg or Canva support if you need one for your accounting.</li>
+<li><strong>Annual plan?</strong> Watch for the pro-rata refund to your original payment method, as reported above, and contact support if it doesn't arrive.</li>
+<li><strong>Fix your automations.</strong> If a plugin, script, Zapier step or shop integration called remove.bg, it will now fail. Find it and switch it to a new provider.</li>
 <li><strong>Pick your replacement and test it on your hardest photo.</strong> Hair, glass and product shots with text on the packaging show differences between tools fast.</li>
 </ul>
 
@@ -51,8 +51,8 @@ steps=[
 "<strong>Got a folder of photos?</strong> Use the <a href=\"../#batch\">Batch</a> tab: one set of settings, one ZIP out.",
 ],
 faqs=[
-("When does remove.bg shut down?", "remove.bg's pricing page says the standalone website will no longer be available from 1 December 2026 at 9:00am CET, and that background removal is moving to Canva."),
-("What happens to my remove.bg credits or subscription?", "According to Photoroom's summary of remove.bg's FAQ, unused pay-as-you-go credits expire on 1 December 2026, subscriptions end that day, and annual plans get a pro-rata refund for unused time. Confirm in your remove.bg account and download your invoices before the cutoff."),
+("When did remove.bg shut down?", "remove.bg's pricing page said the standalone website would no longer be available from 1 December 2026 at 9:00am CET, and that background removal was moving to Canva."),
+("What happened to my remove.bg credits or subscription?", "According to Photoroom's summary of remove.bg's FAQ, unused pay-as-you-go credits expired on 1 December 2026, subscriptions ended that day, and annual plans get a pro-rata refund for unused time. Contact remove.bg or Canva support about anything missing."),
 ("Will I need a Canva account?", "To use Canva's background remover, yes. Canva says its Background Remover is included with paid Canva plans. Independent tools like Peelo need no account."),
 ("Is there a free remove.bg replacement with no signup?", "Yes. Peelo is free for single photos at full resolution, with no account, credits or watermark, and processes images in your browser without uploading them."),
 ("Can I still remove backgrounds in bulk?", "Yes. Peelo's batch mode handles 3 photos at a time for free, or up to 200 per run with Batch Pro for a one-time $19."),
