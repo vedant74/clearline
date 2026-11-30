@@ -399,3 +399,19 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Next:** Mon — metrics + plan (remove.bg closes Tue 1 Dec). Thu 3 Dec — past-tense pass (wording prepared in Nov 26 entry). Wed 2 Dec candidate — Adobe Express QR rescue guide.
 
 **Needs Vedant:** post threads 1 and 2 (best; #1 active this week). Still open: GoatCounter access, iPhone Peelo fix (segment.js), $9 vs $19 decision, optional 3:4 framing.
+
+## 2026-11-30 (Mon) — Metrics + plan (remove.bg closes Tue 1 Dec, 9:00 CET = 3:00 ET)
+
+**Metrics:** none, fourth Monday in a row. curl to hyphenatesi.goatcounter.com returns 000 (proxy), and WebFetch fails with PROVENANCE_REQUIRED (permission prompt not answered in the unattended run). Weekly planning is still blind; the cheapest fix is Vedant pasting a 3-line weekly summary (visits, top 5 pages, top referrers, upgrade-click/pro-unlocked counts) into this log, or allowing the domain for scheduled runs.
+
+**Quick improvement (prepared, not merged):** branch `removebg-past-tense` (commit a4b09c3). Past-tense pass moved from Thu to **Tue**, because the site closes at 3:00 ET Tuesday, before Tuesday's run, and both pages + the Peelo landing FAQ would otherwise read "is shutting down" for two days at peak search time. Changes: shutting-down page title "remove.bg Shut Down on Dec 1, 2026: What to Use Now" (51), new description (144), lede/body/FAQ past tense, pre-cutoff checklist replaced with "If you used remove.bg" (receipts by email, annual refund, fix automations); remove-bg-alternative description/lede/table header/FAQ past tense, "save first" step removed, API FAQ now names Leonardo.ai per Photoroom; Peelo landing FAQ + JSON-LD + "Switching from remove.bg?" paragraph; homepage and guide-list link text "remove.bg shut down". All wording is "remove.bg's pricing page said…", so nothing claims what we didn't see. site_check on the branch: 38 pages, 34 sitemap URLs, OK. URLs unchanged.
+**Tuesday merge steps:** try to open remove.bg and remove.bg/pricing (only mention a redirect to Canva if actually seen); `git merge removebg-past-tense`; bump peelo/sitemap.xml lastmod for both pages + sitemap index; rerun gen_guides.py if main's sources changed; site_check; push.
+
+**This week's three target topics:**
+1. **Tue (Peelo): merge the past-tense pass (above), then the Depop listing photos guide.** Why: Depop is the next reseller guide in the backlog, and Gen-Z sellers list heavily over December. Open Depop's own help pages for photo count and aspect ratio before writing (don't assume square; Poshmark moved to 3:4). If time is short, ship the merge and push the guide to a later day — the merge is time-critical, the guide isn't.
+2. **Wed (ForeverQR): "Adobe Express QR code can't be edited / Manage QR missing" rescue guide.** Why: Friday's scan found real, ongoing demand from Adobe Express users whose dynamic codes can't be managed (staff posts 10 Sep and 20 Nov 2026). Cite only staff posts by date, explain static vs dynamic, how to tell what a printed code points to (verify how Adobe's short links look before claiming), and the "point a static code at a page you control" fix. No speculation on Adobe's plans.
+3. **Thu (improve): Peelo landing copy for resellers — surface the Blur background and Refine brush.** Why: two signals (Mercari's blur finding; eBay sellers losing the eraser in eBay's own remover) point at features Peelo has but the hero doesn't mention. Copy-only, no pricing. If nothing else needs fixing after the merge, do this.
+
+**Backlog:** Vinted guide; Peelo craft/maker photo guide to cross-link from the craft fair QR guide; BatchBG side-by-side test; yard sale sign (spring).
+
+**Needs Vedant:** GoatCounter numbers (paste weekly or allow the domain), four weeks blind. Still open: post Nov 27 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision, optional 3:4 framing.
