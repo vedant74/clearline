@@ -88,7 +88,12 @@ R = {
     ],
     "poshmark-cover-photo-background": [
         ("ebay-white-background-photos", "crosslisting the same item on eBay"),
-        ("bulk-background-remover", "clean up several listing photos with one set of settings"),
+        ("depop-photo-background", "a square cover on white for the same item on Depop"),
         ("mercari-listing-photos-background", "crosslisting to Mercari, with a blurred rather than white background"),
+    ],
+    "depop-photo-background": [
+        ("poshmark-cover-photo-background", "a 3:4 portrait cover for the same item on Poshmark"),
+        ("mercari-listing-photos-background", "crosslisting to Mercari, where a blurred background may beat white"),
+        ("bulk-background-remover", "the same background and square framing on several photos at once"),
     ],
 }

@@ -34,7 +34,7 @@ body="""
 <li><strong>You already pay for Canva:</strong> Canva's Background Remover is the official destination and is included with paid Canva plans.</li>
 <li><strong>You want something free with no account:</strong> an in-browser tool like <a href="../">Peelo</a> removes backgrounds at your photo's full resolution, with no signup, credits or watermark. Your photo is processed on your device and never uploaded.</li>
 <li><strong>You process batches of product photos:</strong> look for batch support and check the price per photo. Peelo's batch mode is free for 3 photos at a time, and Batch Pro handles up to 200 per run for a one-time $19, with no subscription.</li>
-<li><strong>You sell on eBay, Poshmark, Mercari or other marketplaces:</strong> the platform's rules matter more than the tool. We've written up <a href="../ebay-white-background-photos/">white background eBay photos</a>, <a href="../poshmark-cover-photo-background/">Poshmark's new 3:4 cover photos</a>, <a href="../mercari-listing-photos-background/">Mercari listing photos</a> (where a blurred background may beat white) and <a href="../white-background-amazon-product-photo/">Amazon main images</a>.</li>
+<li><strong>You sell on eBay, Poshmark, Mercari, Depop or other marketplaces:</strong> the platform's rules matter more than the tool. We've written up <a href="../ebay-white-background-photos/">white background eBay photos</a>, <a href="../poshmark-cover-photo-background/">Poshmark's new 3:4 cover photos</a>, <a href="../mercari-listing-photos-background/">Mercari listing photos</a> (where a blurred background may beat white), <a href="../depop-photo-background/">square Depop photos</a> and <a href="../white-background-amazon-product-photo/">Amazon main images</a>.</li>
 <li><strong>You used the API:</strong> you'll need another API provider (remove.bg points API users to Leonardo.ai, per Photoroom's summary). Peelo is a browser tool and doesn't offer an API.</li>
 </ul>
 <p>For a side-by-side table of the main options, see our <a href="../remove-bg-alternative/">remove.bg alternative comparison</a>.</p>
@@ -420,5 +420,72 @@ sources=[
 ("Photoroom: Mercari customer story (19 November 2026)", "https://www.photoroom.com/customer-stories/mercari", "white-background test lowered seller conversion and sell-through; one-tap background blur in the camera instead (vendor case study)"),
 ],
 checked="24 November 2026",
+),
+# ---------------------------------------------------------------------------------------------
+dict(
+slug="depop-photo-background",
+title="Depop Photos: White Background, Square Fit | Peelo",
+og_title="Depop listing photos: a clean square photo without cropping your item",
+description="Make Depop photos with a pure white or solid background, framed square so nothing gets cropped. Free, full resolution, runs in your browser.",
+crumb="Depop listing photos",
+h1="Depop photos: a clean background and a square frame that doesn't crop your item",
+lede="Depop shows listings in a square grid, and its own guides ask for a clean, plain backdrop. Most phone photos are tall, so a dress on a hanger or a full outfit gets its top or bottom cut off. Here's how to get a square photo on pure white (or a colour that suits your shop) with the whole item in it.",
+cta=dict(href="?bg=white&format=square", label="Open Peelo with a white, square frame", note="Keeps the whole item and fills the rest of the square with white. Full resolution, nothing uploaded."),
+body="""
+<h2>What Depop asks for</h2>
+<p>From Depop's own seller blog and curation guide:</p>
+<ul>
+<li><strong>Square photos.</strong> The curation guide asks for "photos to be square so they'll fit on the grid within the app", and Depop's tips call the feed square.</li>
+<li><strong>A plain backdrop.</strong> Depop's photography guide suggests a white backdrop, and says that whatever you use should be "pure white". A solid colour works for flat lays; busy or clashing patterns don't.</li>
+<li><strong>A clean first photo.</strong> The first photo is the one people see first, so Depop says to make it a clean shot of the entire item.</li>
+<li><strong>No borders.</strong> Depop says borders look messy in the square feed and that bordered photos won't be featured on Explore.</li>
+<li><strong>Your own photos.</strong> Depop says stock photos are often a breach of copyright and that listings using them get removed.</li>
+<li><strong>Natural light</strong>, so buyers see the item's true colour, and photos of tags and any flaws.</li>
+</ul>
+<p>Depop's listing tips page says each listing has space for up to four photos and recommends adding a video too. Its blog posts aren't dated, so go by what your app currently allows.</p>
+
+<h2>The real problem: tall photos in a square grid</h2>
+<p>Clothes are usually shot tall: on a hanger, on a door, or worn in a mirror. Crop that to a square and you lose the neckline or the hem, which are often exactly what a buyer wants to see. Shooting from further away fixes the crop but leaves lots of wall, floor and room in the photo.</p>
+<p>Peelo handles both. It cuts out the item (or you wearing it), puts it on the background you pick, and with <em>Square, centred</em> framing it places the whole item in the middle of a square with even space around it. The <em>Subject fills</em> slider sets how much of the square the item takes up; 85% is the default, and 90–95% works well for clothes so they don't look small in the grid.</p>
+<p>Because the extra space is the same colour as the background, it doesn't look like a border. Avoid adding a contrasting frame or a different-coloured edge around the photo yourself.</p>
+
+<h2>White, a colour, or blur?</h2>
+<ul>
+<li><strong>Pure white</strong> is the safe default and what Depop's photography guide describes. It suits flat lays, hanger shots, shoes and accessories.</li>
+<li><strong>A solid colour</strong> can give your shop a consistent look, which Depop's curation guide says the most successful shops have. Pick one and use it on every cover photo. Choose a colour that doesn't clash with or blend into the item.</li>
+<li><strong>Blur</strong> keeps a real setting (your room, a street) but softens it. Useful for worn shots where the location adds to the style. Keep it light so edges around hair and loose fabric don't look cut out.</li>
+</ul>
+
+<h2>Keep it honest</h2>
+<p>Change the background, never the item. Don't brush out stains, pilling, fading or holes, and keep the colour true: Depop asks for natural light so buyers see the real colour. Use the cleaned-up photo as your cover and keep tag, label and flaw close-ups exactly as shot.</p>
+<p>Edge detail matters on clothing. Lace, mesh, fringe, fluffy knits and loose hair are where any background remover struggles. Check them with the before/after slider and use <em>Refine edges → Restore</em> to paint back anything that got clipped, or <em>Erase</em> to remove leftover bits of hanger or wall. If the gap between the arm and body of a garment still shows the old background, erase it so the white shows through.</p>
+
+<h2>Crosslisting the same item</h2>
+<p>Peelo saves an ordinary file to your device, so one photo can become a square white cover for Depop, a <a href="../poshmark-cover-photo-background/">3:4 portrait cover for Poshmark</a> and a <a href="../mercari-listing-photos-background/">blurred-background photo for Mercari</a>.</p>
+""",
+steps_title="How to make a square Depop cover photo",
+steps=[
+"<strong>Shoot in natural light</strong> with the whole item in frame: flat lay on a plain surface, on a hanger, or worn. Iron or steam it first.",
+"<strong>Open <a href=\"../?bg=white&amp;format=square\">Peelo with a white, square frame</a></strong> and add your photo. The first run downloads the AI model once (about 91 MB); after that it loads from your browser's cache.",
+"<strong>Set the fill.</strong> Move <em>Subject fills</em> to about 90% so the item is big in the grid without touching the edges. Pick a colour or Blur instead of white if that suits your shop.",
+"<strong>Check the edges</strong> with the before/after slider; use <em>Refine edges</em> to erase leftover hanger or wall and restore any clipped fabric.",
+"<strong>Download JPG</strong> and add it as the first photo of your Depop listing, followed by your unedited tag and flaw photos.",
+],
+faqs=[
+("What size should Depop photos be?", "Depop's guides ask for square photos so they fit the grid, but they don't give a pixel size. A square at your phone photo's full resolution is fine. Peelo's square framing keeps the full resolution of your item."),
+("Should Depop photos have a white background?", "Depop's photography guide suggests a white backdrop and says it should be pure white, with solid colours also fine for flat lays. Busy or clashing patterns are the thing to avoid."),
+("Why does Depop crop my photos?", "Depop's feed shows listings as squares, so a tall photo gets its top or bottom cut off. Framing the item in a square yourself, with even space around it, means nothing important is cropped."),
+("Can I use photos from the brand's website?", "No. Depop says stock photos are often a breach of copyright and that listings using them are removed. Photograph the item you're actually selling."),
+("Can I do several photos at once?", "Yes. Batch mode applies the same background and framing to 3 photos at a time for free; Batch Pro, a one-time purchase, handles up to 200 per run."),
+("Is Peelo free, and are my photos uploaded?", "It's free at full resolution with no account or watermark, and photos are processed in your browser on your device, not uploaded."),
+],
+sources=[
+("Depop Curation Guide (PDF)", "https://sellers.depop.com/Depop_CurationGuide.pdf", "“Photos to be square so they'll fit on the grid within the app”; simple, bold backgrounds; plain surface for flat lays; no stock images; consistent look"),
+("Depop blog: How to take great photos for your shop", "https://blog.depop.com/articles/lets-talk-photography", "white backdrop that is “pure white”; solid colour for flat lays; first photo should be a clean shot of the entire item"),
+("Depop blog: Tips to take you higher", "https://blog.depop.com/articles/tips-to-take-you-higher", "square feed; no borders (bordered photos won't be featured on Explore); natural light for true colour"),
+("Depop blog: List like a pro", "https://blog.depop.com/articles/list-like-a-pro", "show tags and flaws; stock photos are often a breach of copyright and get removed"),
+("Depop blog: How to list an item on Depop", "https://blog.depop.com/articles/top-10-listing-tips", "space for up to four photos; add a video"),
+],
+checked="1 December 2026",
 ),
 ]

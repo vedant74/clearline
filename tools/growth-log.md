@@ -415,3 +415,22 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Backlog:** Vinted guide; Peelo craft/maker photo guide to cross-link from the craft fair QR guide; BatchBG side-by-side test; yard sale sign (spring).
 
 **Needs Vedant:** GoatCounter numbers (paste weekly or allow the domain), four weeks blind. Still open: post Nov 27 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision, optional 3:4 framing.
+
+## 2026-12-01 (Tue) — remove.bg past-tense pass merged + new Peelo guide: Depop photos
+
+**Did (live on main):**
+- Merged `removebg-past-tense` (prepared Nov 30): https://hyphenatesi.com/peelo/remove-bg-shutting-down/ ("remove.bg Shut Down on Dec 1, 2026: What to Use Now"), https://hyphenatesi.com/peelo/remove-bg-alternative/ wording, Peelo landing FAQ/JSON-LD and link text across guides now past tense. All phrased as "remove.bg's pricing page said…". remove.bg and /pricing still couldn't be fetched (PROVENANCE_REQUIRED in unattended runs), so no redirect-to-Canva claim and "Checked" dates unchanged. Branch can be deleted.
+- https://hyphenatesi.com/peelo/depop-photo-background/ — "Depop Photos: White Background, Square Fit". Angle: Depop's grid is square and its guides ask for pure white / solid backdrops and no borders; tall phone photos of clothes get cropped, so Peelo's Square, centred framing (Subject fills ~90%) keeps the whole item with same-colour padding (not a border). White vs colour (shop consistency) vs light blur; honesty + edge tips for lace/knits/hanger gaps; crosslisting links. CTA `?bg=white&format=square` (checked: preset applies, no page errors).
+- Related: Depop ↔ Poshmark/Mercari (Poshmark's hand-picked list swapped bulk for Depop; bulk still in full list). Shutdown page marketplace bullet now names Depop and links the guide. Added to peelo/index.html #guides, homepage hub, peelo/sitemap.xml; lastmods 2026-12-01 for peelo/, shutdown, alternative, poshmark, sitemap index, homepage.
+
+**Sources (opened today via fetch, none dated):** Depop Curation Guide PDF ("Photos to be square so they'll fit on the grid within the app"), blog "How to take great photos for your shop" (pure white backdrop, first photo = clean shot of whole item), "Tips to take you higher" (square feed, no borders, not featured on Explore), "List like a pro" (tags/flaws, stock photos removed), "How to list an item" (up to four photos, add video). Guide says the posts are undated and to go by the app for photo count.
+
+**Checks:** tools/site_check.py — 39 pages crawled, 35 sitemap URLs, OK. No JS changed.
+
+**Metrics:** not attempted (GoatCounter unreachable from the sandbox).
+
+**Ideas:** Depop video tip ("around twice as likely to sell within 30 days", Depop's claim) — Peelo doesn't do video, so left out. A "Square, solid colour" shop-look preset link could be a Thursday copy item. Vinted is the last reseller guide in the backlog.
+
+**Next:** Wed — ForeverQR "Adobe Express QR can't be edited / Manage QR missing" rescue guide. Thu — Peelo landing copy for resellers (Blur + Refine brush).
+
+**Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Nov 27 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
