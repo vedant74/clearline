@@ -2,7 +2,7 @@
 gen_guides.py renders these above the full guide list and fails if a slug doesn't exist."""
 R = {
     "remove-bg-alternative": [
-        ("remove-bg-shutting-down", "the date, what to save first and a pre-cutoff checklist"),
+        ("remove-bg-shutting-down", "what happened to credits, invoices and the API"),
         ("remove-background-full-resolution-free", "why Peelo can export full resolution without charging"),
         ("remove-background-without-uploading", "how in-browser processing works and how to verify it"),
     ],
