@@ -434,3 +434,21 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Next:** Wed — ForeverQR "Adobe Express QR can't be edited / Manage QR missing" rescue guide. Thu — Peelo landing copy for resellers (Blur + Refine brush).
 
 **Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Nov 27 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-02 (Wed) — New ForeverQR rescue guide: Adobe Express QR code can't be edited
+
+**Did (live on main):**
+- https://hyphenatesi.com/foreverqr/adobe-express-qr-code/ — "Adobe Express QR Code Can’t Be Edited? What to Do" (49 chars). Explains why answers conflict (static-only in 2025 help/staff posts; dynamic via "Track QR code" toggle per Community Manager Sep 2026), Manage QR disabled/missing since Oct 2026 and staff's 20 Nov 2026 "still actively working on getting this functionality restored", no timeline. Scan-first triage: own link = static (change the page/redirect, or sticker), Adobe address (users report go.adobe.io) = dynamic (only Adobe can change it; users say printed ones still work; plan replacement). Prevention: static code → page you control. CTA to scanner; scan counts trade-off stated honestly.
+- Added to every ForeverQR guide's "More guides", foreverqr/index.html guide list, homepage hub, foreverqr/sitemap.xml (2026-12-02). Related-guides link from why-did-my-qr-code-stop-working (lastmod 2026-12-02). Sitemap index + sitemap-pages lastmods bumped.
+
+**Sources (opened today via fetch):** Adobe help "Add QR codes to designs" (updated 17 Dec 2025; static, never expire — partly read via summary); Adobe Community threads 1641275 (Rose DV, Community Manager, Sep 10/16/28 2026), 1653679 (Rose DV, 20 Nov 2026, closed), 1654948 (user, Nov 2026, go.adobe.io), 1225513 (Amitej S, staff, Sep 2025 static only), and the Apr 2025 "Dynamic QR-Code, pls NOT as default" thread (beta). Default state of the toggle is not stated anywhere, so the guide doesn't claim one.
+
+**Checks:** tools/site_check.py — 40 pages crawled, 36 sitemap URLs, OK. New page: no page errors, renders at 390px. No JS changed.
+
+**Metrics:** not attempted (GoatCounter unreachable from the sandbox).
+
+**Ideas:** Friday scan — Adobe threads 1654948 (open, Nov 2026, 37 printed codes) is a natural place for Vedant to link this guide; 1653679 is closed. Same rescue pattern could fit other big-brand generators if forum evidence appears (Canva?), verify first.
+
+**Next:** Thu — Peelo landing copy for resellers (Blur + Refine brush). Fri — distribution scan.
+
+**Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Nov 27 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
