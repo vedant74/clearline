@@ -452,3 +452,20 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Next:** Thu — Peelo landing copy for resellers (Blur + Refine brush). Fri — distribution scan.
 
 **Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Nov 27 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-03 (Thu) — Improve what exists: Peelo landing copy for resellers
+
+**Did (live on main):**
+- https://hyphenatesi.com/peelo/#sellers — new "Selling on eBay, Depop, Poshmark or Mercari?" section after the three feature points. Three plain options: white + square (links `?preset=marketplace#tool`, eBay/Depop guides), "Blur the room, keep it real" (links `?bg=blur#tool`; Mercari finding attributed to the Photoroom case study, links the Mercari guide), and Refine edges erase/restore brush for lace/fur/hanger gaps (the eBay-remover pain from the Nov 27 scan). Footnote links Poshmark 3:4 guide and batch. Surfaces Blur and Refine, which the hero never mentioned. Small CSS for list spacing.
+- Comparison table "unlimited for $19 once" now uses `<span data-price>` so it follows config.js PRO_PRICE (it was the one landing-page price that didn't). Other hard-coded $19s (guides, JSON-LD, terms) still listed in the earlier log entry for a price change.
+- peelo/sitemap.xml peelo/ lastmod + sitemap index → 2026-12-03.
+
+**Checks:** tools/site_check.py — 40 pages crawled, 36 sitemap URLs, OK. Section checked at 390px (no horizontal scroll); both preset links apply (Blur radio on; marketplace preset note shown); no page errors (only sandbox-blocked external requests). No JS changed.
+
+**Metrics:** not attempted (GoatCounter unreachable from the sandbox). Can't measure the section's effect without numbers; worth watching upgrade-click and download events vs. last month once Vedant shares a summary.
+
+**Ideas:** Blur as a third quick-preset chip next to "Marketplace photo" (JS change, needs approval). Vinted guide still in backlog.
+
+**Next:** Fri — distribution scan (include Adobe thread 1654948 for the new ForeverQR guide). Mon — metrics + plan.
+
+**Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Nov 27 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
