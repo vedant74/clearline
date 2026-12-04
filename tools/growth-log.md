@@ -469,3 +469,40 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Next:** Fri — distribution scan (include Adobe thread 1654948 for the new ForeverQR guide). Mon — metrics + plan.
 
 **Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Nov 27 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-04 (Fri) — Distribution + market scan
+
+**Published:** nothing (Friday is scan-only). Site checks run before pushing this log.
+
+**Metrics:** not attempted (GoatCounter unreachable from the sandbox).
+
+**Threads (Vedant posts; nothing posted by the agent).** All opened today via fetch. Peelo price read from config.js ($19, 3 free in batch). None mention Peelo/ForeverQR yet.
+
+1. **Adobe Community, "Dynamic QR codes: 'Manage codes' option disappeared, need to change destination URL of a printed QR"** (asked 9 Nov 2026, 2 replies, latest 14 Nov 2026, not locked, no staff reply): https://community.adobe.com/questions-329/dynamic-qr-codes-manage-codes-option-disappeared-need-to-change-destination-url-of-a-printed-qr-1654948
+   Asker has ~37 printed dynamic codes and can't change destinations. Best fit for Wednesday's guide.
+   Suggested reply: "I made a free QR tool, so take this with that in mind, but I wrote up what I could find from Adobe's own staff posts on this: https://hyphenatesi.com/foreverqr/adobe-express-qr-code/ — short version: as of 20 Nov a Community Manager said the team is still working on restoring it, no timeline. Scan one of your printed codes: if the preview shows an Adobe address, only Adobe can change where it goes, so it's worth planning replacements for anything you can't afford to have wrong. For new prints, a static code pointing at a page you control (your own site or a links page) can be 'edited' by editing that page. ForeverQR (https://hyphenatesi.com/foreverqr/) makes those free, no account."
+2. **Microsoft Tech Community, "Look for a QR code creator free and no expiration"** (asked 3 Apr 2026, 13 replies, latest 15 Nov 2026, no lock): https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/look-for-a-qr-code-creator-free-and-no-expiration/4508362
+   Wants static codes for product packaging and signage: no login, no watermark, privacy-friendly. Lots of undisclosed promo already; keep it short and specific to packaging.
+   Suggested reply: "Disclosure: I made this one. ForeverQR (https://hyphenatesi.com/foreverqr/) is static only, free, no login, no watermark, and the code is generated in your browser, so it encodes your link directly with no redirect or tracking. SVG download for print. For packaging, the advice above (SVG, quiet zone, test on iPhone and Android before a print run) is right; I wrote packaging-specific notes here: https://hyphenatesi.com/foreverqr/product-packaging-qr-code/"
+3. **Microsoft Tech Community, "Is online QR code generator safe and good to go?"** (asked 25 Mar 2026, 11 replies, latest 1 Dec 2026, no lock): https://techcommunity.microsoft.com/discussions/windows10space/is-online-qr-code-generator-safe-and-good-to-go/4505794
+   Wants a permanent, no-tracking static code for a portfolio site. Active this week; mostly undisclosed promo replies.
+   Suggested reply: "The safety check that matters: scan the downloaded code and make sure the preview shows your own URL, not the generator's short link. If it's your URL, the code is static and can't be switched off, tracked or expire. I made ForeverQR (https://hyphenatesi.com/foreverqr/), which only makes static codes, generated in your browser (we never see what you put in). Chrome/Edge's built-in 'Create QR code' mentioned above also works for a quick one. Background: https://hyphenatesi.com/foreverqr/qr-code-that-never-expires/"
+4. **eBay Community, "AI Photo Editor Background Edit Not Working"** (iPhone/iPad app errors "try again"; 19 comments; latest absolute timestamp seen 24 Oct 2026, newer relative ones; eBay staff devon@ebay: ticket open, "Product team is working on rolling out a resolution"): https://community.ebay.com/forum/report-ebay-technical-issues-57911/topic/ai-photo-editor-background-edit-not-working-487511/
+   Check the latest reply date before posting; skip if eBay has since fixed it. Peelo's iPhone fix is still open, so the reply points to a computer.
+   Suggested reply: "While eBay's ticket is open: if you have a computer handy, I made a free browser remover, Peelo (https://hyphenatesi.com/peelo/). Choose white, download the JPG, and upload it as a normal photo so eBay's editor isn't involved. It runs on your own computer, keeps full resolution, and has an erase/restore brush for edges. eBay-specific notes: https://hyphenatesi.com/peelo/ebay-white-background-photos/"
+- Skipped: Adobe bug thread "Issue: Dynamic QR code tracking is gone" (1653146, 44 replies, "In Development"; a bug report where people want Adobe's tracking back, promo would be unwelcome); Adobe 1653601 (URL too long to fetch); eBay "Eraser icon missing" (109673, no dates; ~7 months old per a reply); eBay "Background removal tool completely broken on mobile" (likely Apr 2024, fixed by update); eBay 103467 and Ask-a-Mentor 257658 (2023–24, dead). Reddit still unreachable; Nov 20 #5 (r/web_design) remains unchecked.
+
+**Competitor/market moves:**
+- Post-shutdown SERP for "remove.bg what to use instead" is now vendor posts switching to past tense (lassocut "remove.bg closed on 1 December 2026", imagic-ai "Has Shut Down", kenerateai "Alternatives After 1 December", sandbase, byebyebg, alphaupscale, explainx, photogrid, dev.to). No forum demand visible outside Reddit. Peelo's shutdown page competes on a saturated query; long-tail reseller guides remain the better bet.
+- Adobe Express: "Dynamic QR code tracking is gone" bug thread (from 26 Oct 2026) has 44 replies, staff (Rose DV) 29 Oct: "the team has logged this as an issue and is investigating it"; later pinned "I still don't have an update". Demand is ongoing; the Wed guide covers it.
+- eBay iOS background editor erroring (ticket ALERT17111 cited by users, Oct 2026); eraser/refine still missing from eBay's newer tool. Peelo's Refine brush remains the eBay angle — but the iPhone Peelo fix limits who can use it from the eBay app crowd.
+- Photoroom has a dedicated Vinted landing page; remove.bg had a "how to sell on Vinted" post. Vinted guide still unclaimed by us.
+
+**Product/content ideas (ranked):**
+1. **iPhone Peelo fix (segment.js, needs approval)** — eBay/Depop/Poshmark sellers list from phones; today's best Peelo thread had to say "if you have a computer". Highest leverage item that's blocked.
+2. **Vinted guide (Tue)** — last reseller guide in the backlog; check Vinted's own help pages for photo rules first.
+3. ForeverQR "Is this QR code generator safe?" guide — Dec 1 activity on the MS thread; checklist (scan shows your URL, no redirect, no data stored). Wednesday candidate; verify claims against our own code only.
+
+**Next:** Mon — metrics + plan. Tue candidate — Vinted guide.
+
+**Needs Vedant:** post threads 1–3 (1 and 3 best; 3 active this week). Still open: GoatCounter numbers, iPhone Peelo fix (segment.js), $9 vs $19 decision.
