@@ -506,3 +506,18 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Next:** Mon — metrics + plan. Tue candidate — Vinted guide.
 
 **Needs Vedant:** post threads 1–3 (1 and 3 best; 3 active this week). Still open: GoatCounter numbers, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-07 (Mon) — Metrics + plan
+
+**Metrics:** none, fifth Monday in a row. curl to hyphenatesi.goatcounter.com → 000 (proxy); WebFetch → PROVENANCE_REQUIRED (permission prompt unanswered in unattended runs). The Blur/Refine reseller section (Thu 3 Dec) and the remove.bg past-tense pass can't be evaluated. Fix is still: Vedant pastes a weekly 3-line summary here (visits, top 5 pages, top referrers, upgrade-click/pro-unlocked counts), or allows the domain for scheduled runs.
+
+**Quick improvement (live on main):** fact refresh of https://hyphenatesi.com/foreverqr/adobe-express-qr-code/. Adobe's bug report "Issue: Dynamic QR code tracking is gone" (1653146, tag "Acknowledged", 46 replies, read today) has a pinned Community Manager (Rose DV) reply, undated in the fetch: Manage QR Codes and dynamic codes were "an experimental capability, labeled as beta. The team is evaluating how it should work going forward", "no date or commitment", and "Existing dynamic QR codes will keep redirecting and scans are still being recorded." Guide previously said "Adobe hasn't said anything either way" — now quotes the staff statement (body, Option B, FAQ + JSON-LD), adds the bug report to Sources, "Checked 7 December 2026". No staff post after 20 Nov on 1653146 or 1654948; nobody reports Manage QR back. foreverqr/sitemap.xml lastmod + sitemap index → 2026-12-07. site_check: 40 pages, 36 sitemap URLs, OK.
+
+**This week's three target topics:**
+1. **Tue (Peelo): Vinted listing photos guide.** Why: last reseller guide in the backlog; Photoroom has a Vinted page, we don't; December is peak clear-out/gift resale. Sources needed first: Vinted's "What photos you should upload" (help/48) and "Uploading step by step" (help/375). Today vinted.com/help/48 and /375 failed to fetch (client error); try vinted.co.uk/help/48 and /help/375 Tuesday. Don't state photo count/aspect ratio/rules without having opened a Vinted page. If Vinted is unreachable, fall back to "Facebook Marketplace photos" only if FB's own help page can be opened; otherwise push to Thu and do a different verified topic.
+2. **Wed (ForeverQR): "Is this QR code generator safe?" checklist.** Why: MS Tech Community thread active 1 Dec; the safety question (tracking, expiry, redirects, data) is ForeverQR's strongest honest differentiator. Every claim about ForeverQR must be verified in foreverqr/js (generated in browser, no network calls with the content, no redirect); generic checks (scan shows your own URL = static) need no outside source. No claims about specific competitors unless sourced.
+3. **Thu (improve): cross-links + reseller hub coherence.** Add Vinted to the eBay/Depop/Poshmark/Mercari guides' related lists and the Peelo #sellers section; link the new safety guide from qr-code-that-never-expires, adobe-express-qr-code and why-did-my-qr-code-stop-working; check titles/descriptions of the five reseller guides for consistency. Copy-only.
+
+**Backlog:** Peelo craft/maker photo guide (cross-link from craft fair QR guide); BatchBG side-by-side test; yard sale sign (spring); Blur preset chip (JS, needs approval).
+
+**Needs Vedant:** GoatCounter numbers (five weeks blind). Still open: post Dec 4 threads 1 and 3, iPhone Peelo fix (segment.js), $9 vs $19 decision. Old branches removebg-past-tense (merged) can be deleted.
