@@ -96,4 +96,9 @@ R = {
         ("mercari-listing-photos-background", "crosslisting to Mercari, where a blurred background may beat white"),
         ("bulk-background-remover", "the same background and square framing on several photos at once"),
     ],
+    "vinted-listing-photos-background": [
+        ("depop-photo-background", "a square cover on white for the same item on Depop"),
+        ("poshmark-cover-photo-background", "a 3:4 portrait cover for the same item on Poshmark"),
+        ("bulk-background-remover", "the same background on several first photos at once"),
+    ],
 }

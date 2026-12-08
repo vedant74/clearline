@@ -521,3 +521,19 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Backlog:** Peelo craft/maker photo guide (cross-link from craft fair QR guide); BatchBG side-by-side test; yard sale sign (spring); Blur preset chip (JS, needs approval).
 
 **Needs Vedant:** GoatCounter numbers (five weeks blind). Still open: post Dec 4 threads 1 and 3, iPhone Peelo fix (segment.js), $9 vs $19 decision. Old branches removebg-past-tense (merged) can be deleted.
+
+## 2026-12-08 (Tue) — New Peelo guide: Vinted listing photos
+
+**Did (live on main):**
+- https://hyphenatesi.com/peelo/vinted-listing-photos-background/ — "Vinted Photos: Clean Background, Real Details" (53). Angle: Vinted's help sets no background colour or photo shape; it cares about the whole item, labels and flaws (and authenticity for branded items). So: clean up only the first (front) photo with white / light neutral / Blur, keep Original framing (switch to Square if Vinted's preview crops), leave back/labels/details/flaws unedited, don't recolour. Edge tips (Refine edges), crosslisting links. CTA `?bg=white&format=original`. Related: Depop, Poshmark, bulk.
+- Added to peelo/index.html #guides, homepage hub, peelo/sitemap.xml (2026-12-08); peelo/ + homepage + sitemap index lastmods → 2026-12-08. All guides' "More guides" lists regenerated.
+
+**Sources (opened today via fetch, none dated):** Vinted help "Uploading step by step" UK (help/4/375: up to 20 images, show flaws, clean/wash items, sizing labels for multi-size listings) and US (help/375: up to 20, SNAD returns); "How to take photos of branded items" (help/601: front of entire item first, back, labels/codes, ≥3 detail close-ups, proof of purchase, natural light, listings may be hidden/deleted if authenticity not shown). help/48 ("What photos you should upload") failed to fetch on .co.uk and .com (client error), so nothing from it is used. No claim about Vinted's grid aspect ratio (not verified).
+
+**Checks:** tools/site_check.py — 41 pages crawled, 37 sitemap URLs, OK. No JS changed.
+
+**Metrics:** not attempted (GoatCounter unreachable from the sandbox).
+
+**Next:** Wed — ForeverQR "Is this QR code generator safe?" checklist. Thu — cross-links: add Vinted to eBay/Depop/Poshmark/Mercari related lists (related.py) and the Peelo #sellers section; link the safety guide from QR rescue guides.
+
+**Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Dec 4 threads 1 and 3, iPhone Peelo fix (segment.js), $9 vs $19 decision.

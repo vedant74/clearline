@@ -488,4 +488,70 @@ sources=[
 ],
 checked="1 December 2026",
 ),
+# ---------------------------------------------------------------------------------------------
+dict(
+slug="vinted-listing-photos-background",
+title="Vinted Photos: Clean Background, Real Details | Peelo",
+og_title="Vinted listing photos: a clean first photo that still shows the real item",
+description="Give your Vinted cover photo a clean white, colour or blurred background while keeping labels and flaws real. Free, full resolution, in your browser.",
+crumb="Vinted listing photos",
+h1="Vinted photos: a clean first photo that still shows the real item",
+lede="Vinted lets you add up to 20 photos, and its help pages care far more about what they show (the whole item, labels, flaws) than about the backdrop. That makes the first photo the one worth tidying: the item on a plain or softly blurred background, at full resolution, with every other photo left exactly as shot.",
+cta=dict(href="?bg=white&format=original", label="Open Peelo with a white background", note="Keeps your photo's shape and full resolution. Nothing is uploaded."),
+body="""
+<h2>What Vinted's help pages ask for</h2>
+<p>From Vinted's own help centre (the UK and US versions say the same on photos, except where noted):</p>
+<ul>
+<li><strong>Up to 20 photos.</strong> The step-by-step listing page says to "upload clear photos of your item (up to 20 images)".</li>
+<li><strong>Show the flaws.</strong> Vinted asks you to "show any item flaws or defects in the photos and mention them in the description". The US page adds that an item that's significantly not as described can be returned for a refund.</li>
+<li><strong>Clean items.</strong> The UK page recommends washing or disinfecting items in a way that suits the material before you list them.</li>
+<li><strong>For branded items, a set order.</strong> Vinted's branded-items page says to start with "a photo of the entire item from the front", show the back next, then the labels, tags or codes, plus at least 3 close-ups of details such as stitching, zips or serial numbers, and proof of purchase when you have it. It asks for "good, natural lighting" with any text readable.</li>
+<li><strong>Size labels for repeat items.</strong> If you list the same item in several sizes, Vinted asks for photos of each item's sizing label.</li>
+</ul>
+<p>Vinted says it may hide or delete a listing whose photos don't show the item's authenticity. None of these pages sets a background colour or a photo shape, so there's no "Vinted white background rule" to follow. A clean first photo is about standing out in the feed, not about passing a check.</p>
+
+<h2>Which photo to clean up (and which to leave alone)</h2>
+<p>Only the first photo, the full view of the item from the front. That's the one buyers see while scrolling, and it's usually the one with a bed, a door or a cluttered floor behind it.</p>
+<p>Leave the rest exactly as shot: the back, labels, care tags, stitching, serial numbers, receipts and every flaw. Those are evidence. Vinted asks for them so buyers (and Vinted) can see what you're really selling, and a cut-out or retouched label photo works against you. The same goes for colour: don't brighten or recolour the item, because a buyer who receives a different shade has a fair complaint.</p>
+
+<h2>White, a colour, or blur?</h2>
+<ul>
+<li><strong>White</strong> looks tidy and makes the item's outline easy to read at thumbnail size. Good for shoes, bags, accessories and flat lays.</li>
+<li><strong>A light, neutral colour</strong> (soft grey, beige) is easier on white or cream clothes, which can disappear on pure white. Using the same colour on every first photo also gives your wardrobe a consistent look.</li>
+<li><strong>Blur</strong> keeps the real room or street but softens it. It suits worn or mirror shots, keeps the photo feeling like a real person's listing, and is the most forgiving option around loose hair and fabric edges.</li>
+</ul>
+
+<h2>Shape and size</h2>
+<p>Because Vinted's help pages don't specify a shape, keep Peelo's <em>Original</em> framing, which keeps your photo's own proportions. Then check how the first photo looks in Vinted's preview before you publish. If the app crops off a hem or a neckline, switch Peelo to <em>Square, centred</em> so the whole item sits in the middle with even, same-colour space around it.</p>
+<p>Peelo exports at full resolution (up to 16 MP), so close-up details stay sharp if a buyer zooms in.</p>
+
+<h2>Getting clothing edges right</h2>
+<p>Lace, mesh, fringe, fluffy knits and hair are where every background remover struggles. Drag the before/after slider and look closely. Use <em>Refine edges → Restore</em> to paint back any fabric that got clipped, and <em>Erase</em> to remove leftover bits of hanger, door or wall, including the gap between a sleeve and the body. If an edge still looks cut out, Blur is a better choice for that photo than a solid colour.</p>
+
+<h2>Crosslisting</h2>
+<p>Peelo saves an ordinary file to your device, so the same cleaned-up photo can be reused elsewhere: a <a href="../depop-photo-background/">square cover for Depop</a>, a <a href="../poshmark-cover-photo-background/">3:4 portrait cover for Poshmark</a> or a <a href="../ebay-white-background-photos/">white photo for eBay</a>.</p>
+""",
+steps_title="How to make a clean Vinted first photo",
+steps=[
+"<strong>Shoot the whole item from the front</strong> in natural light: flat lay, on a hanger, or worn. Make sure it's clean and pressed first.",
+"<strong>Open <a href=\"../?bg=white&amp;format=original\">Peelo with a white background</a></strong> and add the photo. The first run downloads the AI model once (about 91 MB); after that it loads from your browser's cache.",
+"<strong>Pick the background:</strong> white, a light colour, or Blur. Keep <em>Original</em> framing unless Vinted's preview crops the item.",
+"<strong>Check the edges</strong> with the before/after slider and use <em>Refine edges</em> to restore clipped fabric or erase leftover hanger and wall.",
+"<strong>Download JPG</strong> and add it as the first photo of your Vinted listing, followed by the back, labels, details and flaws, all unedited.",
+],
+faqs=[
+("Does Vinted require a white background?", "No. Vinted's help pages ask for clear photos in good natural light that show the whole item, its labels and any flaws, but they don't set a background colour. A plain or blurred background on the first photo is a choice to make it stand out, not a rule."),
+("How many photos can I add on Vinted?", "Vinted's listing help says up to 20. For branded items it asks for the front, the back, the labels or codes and at least 3 close-ups of details."),
+("Can I edit my Vinted photos?", "Changing the background of your first photo is fine as long as the item itself is unchanged. Don't retouch flaws, labels or colours: Vinted asks you to show defects, and it can hide or delete listings whose photos don't show authenticity."),
+("What shape should Vinted photos be?", "Vinted's help pages don't say. Keep your photo's original proportions, check Vinted's preview, and if the item gets cropped, use square framing so it sits in the middle with space around it."),
+("Can I do several photos at once?", "Yes. Batch mode applies the same background and framing to 3 photos at a time for free; Batch Pro, a one-time purchase, handles up to 200 per run."),
+("Is Peelo free, and are my photos uploaded?", "It's free at full resolution with no account or watermark, and photos are processed in your browser on your device, not uploaded."),
+],
+sources=[
+("Vinted help: Uploading step by step (UK)", "https://www.vinted.co.uk/help/4/375-uploading-step-by-step", "“Upload clear photos of your item (up to 20 images)”; show flaws or defects; clean items; sizing labels for the same item in different sizes"),
+("Vinted help: Uploading an item step by step (US)", "https://www.vinted.com/help/375-uploading-an-item-step-by-step", "up to 20 images; items significantly not as described can be returned for a refund"),
+("Vinted help: How to take photos of branded items", "https://www.vinted.co.uk/help/601", "front of the entire item first, then the back, labels/tags/codes, at least 3 detail close-ups, proof of purchase; good natural lighting; listings may be hidden or deleted if photos don't show authenticity"),
+],
+checked="8 December 2026",
+),
 ]
