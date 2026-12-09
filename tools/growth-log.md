@@ -537,3 +537,23 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Next:** Wed — ForeverQR "Is this QR code generator safe?" checklist. Thu — cross-links: add Vinted to eBay/Depop/Poshmark/Mercari related lists (related.py) and the Peelo #sellers section; link the safety guide from QR rescue guides.
 
 **Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Dec 4 threads 1 and 3, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-09 (Wed) — New ForeverQR guide: Are free QR code generators safe?
+
+**Did (live on main):**
+- https://hyphenatesi.com/foreverqr/are-qr-code-generators-safe/ — "Are Free QR Code Generators Safe? A 5-Point Check" (49). Five checks a creator can run without trusting anyone: (1) scan the download — own address = static, generator short link = dynamic/rented; (2) "free" shouldn't need an account/trial, check for watermarks; (3) offline test: load page, go offline, make a code — if it still works it was made on-device; (4) destination https, exact page, test on two phones; (5) sticker-over risk on public signs (FTC quote), print the domain in words next to the code. Honest "How ForeverQR answers these" section incl. GoatCounter page views/events (matches privacy.html) and trade-offs (no scan counts, can't edit). 4-question FAQ + JSON-LD.
+- Added to every ForeverQR guide's "More guides", foreverqr/index.html guide list, homepage hub, foreverqr/sitemap.xml. Related-guides links from qr-code-that-never-expires and why-did-my-qr-code-stop-working. Lastmods → 2026-12-09 (foreverqr/, never-expires, why-did, new page, sitemap index, homepage).
+
+**Verified in our code:** foreverqr/js/app.js — analytics `track()` sends only event names; only network call is the waitlist form (SIGNUP_ENDPOINT empty → sends nothing). Playwright: loaded /foreverqr/?type=url, set context offline, typed a URL → payload updated, zero requests after load. So the offline-test claim holds for ForeverQR.
+
+**Sources (opened today via fetch):** FTC consumer alert "Scammers hide harmful links in QR codes to steal your information" (Alvaro Puig, Dec 6 2023): "There are reports of scammers covering up QR codes on parking meters with a QR code of their own." QR Code Generator trial-expiry help page failed to fetch (PROVENANCE_REQUIRED), so the new guide makes no provider-specific claim and links our why-did guide instead.
+
+**Checks:** tools/site_check.py — 42 pages crawled, 38 sitemap URLs, OK. New page 390px no horizontal scroll, no page errors. No JS changed.
+
+**Metrics:** not attempted (GoatCounter unreachable from the sandbox).
+
+**Ideas:** Friday — MS Tech Community "Is online QR code generator safe" thread (4505794) is now a direct fit for this guide; update the Dec 4 suggested reply #3 to link it. The scanner's link warnings (http, punycode, raw IP, @ trick, shorteners) could get its own "how to check a QR code before you scan" guide for the scanning side.
+
+**Next:** Thu — cross-links: Vinted into eBay/Depop/Poshmark/Mercari related lists (related.py) and Peelo #sellers section; reseller guide title/description consistency.
+
+**Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Dec 4 threads 1 and 3, iPhone Peelo fix (segment.js), $9 vs $19 decision.
