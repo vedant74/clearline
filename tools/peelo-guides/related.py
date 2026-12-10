@@ -80,25 +80,30 @@ R = {
         ("white-background-amazon-product-photo", "Amazon's stricter pure-white main image rules"),
         ("bulk-background-remover", "a whole folder of listing photos, resized to 1600 px"),
         ("mercari-listing-photos-background", "if you crosslist to Mercari, where a blurred background may beat white"),
+        ("vinted-listing-photos-background", "if you crosslist clothing to Vinted, where labels and flaws matter more than the backdrop"),
     ],
     "mercari-listing-photos-background": [
         ("ebay-white-background-photos", "a white square for the same item on eBay"),
         ("poshmark-cover-photo-background", "a 3:4 portrait cover for the same item on Poshmark"),
         ("bulk-background-remover", "the same background on several listing photos at once"),
+        ("vinted-listing-photos-background", "a clean first photo for the same item on Vinted"),
     ],
     "poshmark-cover-photo-background": [
         ("ebay-white-background-photos", "crosslisting the same item on eBay"),
         ("depop-photo-background", "a square cover on white for the same item on Depop"),
         ("mercari-listing-photos-background", "crosslisting to Mercari, with a blurred rather than white background"),
+        ("vinted-listing-photos-background", "crosslisting to Vinted: clean up the first photo, keep labels and flaws as shot"),
     ],
     "depop-photo-background": [
         ("poshmark-cover-photo-background", "a 3:4 portrait cover for the same item on Poshmark"),
         ("mercari-listing-photos-background", "crosslisting to Mercari, where a blurred background may beat white"),
         ("bulk-background-remover", "the same background and square framing on several photos at once"),
+        ("vinted-listing-photos-background", "crosslisting to Vinted, which cares more about labels and flaws than the backdrop"),
     ],
     "vinted-listing-photos-background": [
         ("depop-photo-background", "a square cover on white for the same item on Depop"),
         ("poshmark-cover-photo-background", "a 3:4 portrait cover for the same item on Poshmark"),
         ("bulk-background-remover", "the same background on several first photos at once"),
+        ("ebay-white-background-photos", "a white square for the same item on eBay"),
     ],
 }

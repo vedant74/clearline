@@ -250,7 +250,7 @@ body="""
 <p>Be practical about this. If you shoot and list from your phone in the eBay app, eBay's built-in background tool is the quickest route: it replaces the background with white (or a studio or AI scene) right inside the listing. eBay's help pages describe the same option in the website's listing tool too.</p>
 <p>Peelo is more useful when:</p>
 <ul>
-<li><strong>You crosslist.</strong> Peelo gives you a file on your device, so the same white-background photo can go to eBay, Poshmark, Mercari, Depop or your own shop.</li>
+<li><strong>You crosslist.</strong> Peelo gives you a file on your device, so the same white-background photo can go to eBay, Poshmark, Mercari, Depop, Vinted or your own shop.</li>
 <li><strong>You want to fix edges yourself.</strong> Straps, buckles, laces and chain links sometimes get clipped by any automatic remover. Peelo's <em>Refine edges</em> brush lets you restore them or erase leftover background.</li>
 <li><strong>You have a pile of photos.</strong> <a href="../bulk-background-remover/">Batch mode</a> applies the same settings to many photos and can resize them all to 1600 px.</li>
 <li><strong>You'd rather not install another app or create an account.</strong> Peelo runs in the browser, on a computer or a phone, and photos aren't uploaded.</li>
@@ -396,7 +396,7 @@ body="""
 <p>Only change the background, never the item. Don't brush out stains, scratches, pilling or missing parts: Mercari asks you to show flaws, and a buyer who gets something worse than the photos isn't going to leave a good review. Background editing belongs on your first photo and maybe one or two others; close-ups of tags, labels and wear are better left exactly as shot.</p>
 
 <h2>Crosslisting the same item</h2>
-<p>Peelo saves an ordinary file to your device, so you can make one version per marketplace from the same photo: a blurred cover for Mercari, a <a href="../ebay-white-background-photos/">white square for eBay</a> and a <a href="../poshmark-cover-photo-background/">3:4 portrait for Poshmark</a>.</p>
+<p>Peelo saves an ordinary file to your device, so you can make one version per marketplace from the same photo: a blurred cover for Mercari, a <a href="../ebay-white-background-photos/">white square for eBay</a>, a <a href="../poshmark-cover-photo-background/">3:4 portrait for Poshmark</a> and a <a href="../vinted-listing-photos-background/">clean first photo for Vinted</a>.</p>
 """,
 steps_title="How to clean up a Mercari listing photo",
 steps=[
@@ -461,7 +461,7 @@ body="""
 <p>Edge detail matters on clothing. Lace, mesh, fringe, fluffy knits and loose hair are where any background remover struggles. Check them with the before/after slider and use <em>Refine edges → Restore</em> to paint back anything that got clipped, or <em>Erase</em> to remove leftover bits of hanger or wall. If the gap between the arm and body of a garment still shows the old background, erase it so the white shows through.</p>
 
 <h2>Crosslisting the same item</h2>
-<p>Peelo saves an ordinary file to your device, so one photo can become a square white cover for Depop, a <a href="../poshmark-cover-photo-background/">3:4 portrait cover for Poshmark</a> and a <a href="../mercari-listing-photos-background/">blurred-background photo for Mercari</a>.</p>
+<p>Peelo saves an ordinary file to your device, so one photo can become a square white cover for Depop, a <a href="../poshmark-cover-photo-background/">3:4 portrait cover for Poshmark</a>, a <a href="../mercari-listing-photos-background/">blurred-background photo for Mercari</a> and a <a href="../vinted-listing-photos-background/">clean first photo for Vinted</a>.</p>
 """,
 steps_title="How to make a square Depop cover photo",
 steps=[

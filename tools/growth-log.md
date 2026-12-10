@@ -557,3 +557,20 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Next:** Thu — cross-links: Vinted into eBay/Depop/Poshmark/Mercari related lists (related.py) and Peelo #sellers section; reseller guide title/description consistency.
 
 **Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Dec 4 threads 1 and 3, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-10 (Thu) — Improve what exists: reseller cross-links + safety guide link
+
+**Did (live on main):**
+- Vinted joined the reseller cluster. related.py: Vinted added to the hand-picked "Related guides" of eBay, Mercari, Poshmark and Depop (reasons: labels/flaws matter more than backdrop on Vinted); eBay added to Vinted's list. Crosslisting paragraphs in the Mercari and Depop guides now link the Vinted guide; eBay guide's "You crosslist" line names Vinted. Regenerated all guides.
+- https://hyphenatesi.com/peelo/#sellers — heading now "Selling on eBay, Depop, Poshmark, Mercari or Vinted?" plus one line: on Vinted, clean up only the first photo and keep labels/flaws as shot (links the Vinted guide). Wording matches what Vinted's help pages say (Dec 8 sources).
+- https://hyphenatesi.com/foreverqr/adobe-express-qr-code/ — Related guides now links the new "Are free QR code generators safe?" guide (never-expires and why-did already linked it on Wed).
+- Reviewed the five reseller guide titles/descriptions: all ≤ 60 / ≤ 155 and consistent enough ("<Marketplace> Photos/Cover…| Peelo"); left unchanged rather than churn titles with no data.
+- Lastmods → 2026-12-10: peelo/, five reseller guides, adobe-express-qr-code, both sitemap entries in the index.
+
+**Checks:** tools/site_check.py — 42 pages crawled, 38 sitemap URLs, OK. No JS changed.
+
+**Metrics:** not attempted (GoatCounter unreachable from the sandbox).
+
+**Next:** Fri — distribution scan; refresh Dec 4 reply #3 (MS "Is online QR code generator safe") to link are-qr-code-generators-safe. Backlog: "how to check a QR code before you scan" guide (scanner warnings), Peelo craft/maker guide, Blur preset chip (JS, needs approval).
+
+**Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Dec 4 threads 1 and 3, iPhone Peelo fix (segment.js), $9 vs $19 decision.
