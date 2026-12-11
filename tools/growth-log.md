@@ -574,3 +574,41 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Next:** Fri — distribution scan; refresh Dec 4 reply #3 (MS "Is online QR code generator safe") to link are-qr-code-generators-safe. Backlog: "how to check a QR code before you scan" guide (scanner warnings), Peelo craft/maker guide, Blur preset chip (JS, needs approval).
 
 **Needs Vedant:** nothing new. Still open: GoatCounter numbers, post Dec 4 threads 1 and 3, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-11 (Fri) — Distribution + market scan
+
+**Published:** nothing (Friday is scan-only). tools/site_check.py before pushing this log: 42 pages, 38 sitemap URLs, OK.
+
+**Metrics:** not attempted (GoatCounter unreachable from the sandbox; sixth week blind).
+
+**Fetching was patchy today:** Microsoft Tech Community threads (4505794, 4508362) and Adobe 1654948 returned PROVENANCE_REQUIRED (unread); some pages came from stored copies. Reddit still unreachable. Threads below were opened today unless marked.
+
+**Threads (Vedant posts; nothing posted by the agent).** Peelo price read from config.js: $19, 3 free in batch.
+
+1. **Shopify Community, "Option to automate background removal from product photos"** (asked 18 Jul 2024; latest reply 5 Nov 2026; no accepted answer per page summary; replies name remove.bg, Canva, a paid Pixc app and an "AI Outfit Ideas" tool): https://community.shopify.com/t/option-to-automate-background-removal-from-product-photos/340544
+   Store owner with many product photos wants batch removal. Shopify Community accepts disclosed maker posts (two competitors posted "disclosure: I built it" threads, e.g. CutSubject 2 Dec). Note remove.bg, named in a reply, closed 1 Dec.
+   Suggested reply: "Disclosure: I built this one. Since remove.bg (mentioned above) closed on 1 December, here's another option: Peelo (https://hyphenatesi.com/peelo/) runs the model in your browser, so photos aren't uploaded and you keep full resolution. Batch mode does 3 photos free; unlimited batch is a one-time $19, no subscription. For Shopify I'd export white JPGs at a consistent square size so the collection grid lines up. Bulk walkthrough: https://hyphenatesi.com/peelo/ (see Guides). Honest limit: hair/lace/glass edges sometimes need a touch with the erase/restore brush."
+   (Before posting: re-read PRO_PRICE in peelo/config.js; link the bulk guide URL directly if preferred.)
+2. **Adobe Community, "Track QR codes - Beta"** (asked 23 Mar 2026, 0 replies, no staff answer): https://community.adobe.com/questions-329/track-qr-codes-beta-1554649
+   Express Free user turned on tracked (dynamic) codes and asks if/when they expire. Unanswered for 9 months; our Adobe guide quotes Adobe's later staff statement.
+   Suggested reply: "In case it helps anyone landing here: in Adobe's bug thread on dynamic codes, a Community Manager said the tracked codes were a beta feature and that existing dynamic QR codes will keep redirecting and scans are still being recorded, with no commitment on what happens next. I made a free static QR tool, so I'm biased, but I collected the staff posts here: https://hyphenatesi.com/foreverqr/adobe-express-qr-code/ — if you'll print a lot of them, a static code (scan preview shows your own URL) can't expire because nothing sits in between."
+3. **Adobe Community, "How long do the barcodes (for links) last? If you have a membership…"** (asked 21 Sep 2026, 1 reply; read from stored copy dated 29 Nov): https://community.adobe.com/questions-329/how-long-do-the-barcodes-for-links-last-if-you-have-a-membership-are-they-continuous-1643171
+   Already answered by staff (Rose DV: standard Express codes "don't expire", membership doesn't change that). **Skip posting** — nothing to add; listed so it isn't re-checked.
+4. **Carry-over (not re-opened today, fetch blocked):** MS Tech Community "Is online QR code generator safe and good to go?" 4505794 — updated reply now that the safety guide exists:
+   "The check that matters: scan the downloaded code and make sure the preview shows your own URL, not a generator short link. I made ForeverQR (https://hyphenatesi.com/foreverqr/), static only, made in your browser; I wrote up a 5-point check that works for any generator, including how to test whether a code is made on your device (go offline and see if it still works): https://hyphenatesi.com/foreverqr/are-qr-code-generators-safe/"
+   Also still open from Dec 4: Adobe 1654948 (reply #1) — check the latest reply date before posting.
+- Skipped: eBay 487511 (only a stored copy from 26 Oct available; can't confirm it's still broken — skip unless Vedant sees recent posts); Airbnb "Welcome Book for Guests" (answered, qifi.org already recommended) and "Offering automatic Wifi connection" / "Can I create a QR code for my custom link?" (stored copies, no dates); Apple 255347271 (redirects); Photoshop "Remove Background" bug threads (Photoshop users, wrong fit).
+
+**Competitor/market moves:**
+- Search results for "remove background product photos free" and "remove.bg alternative" are now almost entirely vendor pages (snappyit, navid.me, batchbg, nobg.online, devbento, backgroundless, freeremovebg, lassocut, bgremover.online…); many claim "no upload". "In-browser/private" alone no longer differentiates; full-res + Refine brush + reseller guides + one-time price are the clearer angles.
+- New browser removers launched on Shopify Community with disclosure posts (CutSubject 2 Dec 2026: free, no watermark, no daily limit). Shows Shopify Community tolerates disclosed maker posts.
+- Canva now owns remove.bg; several blogs push "Canva background remover free? what works without Pro". Possible guide angle, but only with Canva's own pricing page opened.
+
+**Product/content ideas (ranked):**
+1. **Vedant posts a disclosed "I built a free in-browser background remover for product photos" thread on Shopify Community** (format competitors already use). Highest reach for least work; asks for feedback, which also gives real user input.
+2. **iPhone Peelo fix (segment.js, needs approval)** — still the main limit for phone-first resellers.
+3. **Shopify product photos guide (Tue candidate):** white/square product images for a Shopify collection grid, batch workflow. Needs Shopify's own help page on image sizes opened first; no numbers otherwise.
+
+**Next:** Mon — metrics + plan (consider Shopify guide; "how to check a QR code before you scan" for Wed).
+
+**Needs Vedant:** post threads 1 and 2 (and Dec 4 #1/#3 if still relevant); consider idea 1. Still open: GoatCounter numbers, iPhone Peelo fix (segment.js), $9 vs $19 decision.
