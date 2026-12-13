@@ -612,3 +612,11 @@ Range Oct 19 – Nov 10: **46 visits** total. Pages: / 18, /peelo 11, /foreverqr
 **Next:** Mon — metrics + plan (consider Shopify guide; "how to check a QR code before you scan" for Wed).
 
 **Needs Vedant:** post threads 1 and 2 (and Dec 4 #1/#3 if still relevant); consider idea 1. Still open: GoatCounter numbers, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-13 (Sun) — GoatCounter now reachable (setup note)
+
+Vedant allowed hyphenatesi.goatcounter.com for these runs; the dashboard is public. Read with curl/Playwright via `?period-start=YYYY-MM-DD&period-end=YYYY-MM-DD` (server-rendered Pages list; referrers/browsers/locations widgets need JS from static.zgo.at, which is still blocked, so they show "Loading…").
+First numbers (visits): since data starts 19 Oct → 95 total; 1 Nov–13 Dec → 66; week 6–12 Dec → 3 (Vinted guide, Adobe QR guide, Depop guide, 1 each).
+Top pages since 19 Oct: / 32, /peelo 13, car photo 3, LinkedIn headshot 3, remove-bg-alternative 3, Amazon white bg 2, /foreverqr 2, remove-without-uploading 2. Events seen: batch-open 2, upgrade-click 2.
+404s hit: /craft-fair-qr-code, /wedding-qr-code, /qr-code-that-never-expires at the site root (real pages live under /foreverqr/). No internal link points there; source unknown. Candidate fix for Thursday: root-level redirect stubs (new pages, not renames).
+Takeaway for Monday: traffic is tiny; guides are getting single-digit visits. Distribution (posting threads) likely matters more than another guide right now.
