@@ -620,3 +620,26 @@ First numbers (visits): since data starts 19 Oct → 95 total; 1 Nov–13 Dec �
 Top pages since 19 Oct: / 32, /peelo 13, car photo 3, LinkedIn headshot 3, remove-bg-alternative 3, Amazon white bg 2, /foreverqr 2, remove-without-uploading 2. Events seen: batch-open 2, upgrade-click 2.
 404s hit: /craft-fair-qr-code, /wedding-qr-code, /qr-code-that-never-expires at the site root (real pages live under /foreverqr/). No internal link points there; source unknown. Candidate fix for Thursday: root-level redirect stubs (new pages, not renames).
 Takeaway for Monday: traffic is tiny; guides are getting single-digit visits. Distribution (posting threads) likely matters more than another guide right now.
+
+## 2026-12-14 (Mon) — Metrics + plan
+
+**Metrics (GoatCounter, public dashboard, read with curl; referrers/locations widgets still need JS from static.zgo.at, which is blocked):**
+- Week 7–13 Dec: **1 visit** (Vinted guide). Week 30 Nov–6 Dec: **10 visits**, but **5 of the 10 were 404s** on root-level slugs: /remove-bg-shutting-down, /remove-bg-alternative, /craft-fair-qr-code, /wedding-qr-code, /qr-code-that-never-expires (real pages are under /peelo/ or /foreverqr/). Other hits: / 2, Adobe QR guide 1, Depop guide 1, Mercari guide 1.
+- All time (19 Oct–14 Dec): / 32, /peelo 13, car photo 3, LinkedIn headshot 3, remove-bg-alternative 3, Amazon white bg 2, /foreverqr 2, remove-without-uploading 2; events batch-open 2, upgrade-click 2. No cutout-done/download events recorded at all, and no pro-unlocked.
+- Read: almost no organic search traffic yet; the remove.bg shutdown week brought no visible spike. New guides get 0–1 visits each. Someone is linking (or typing) guide URLs without the folder prefix, a link we can't see (no referrer widget).
+
+**Quick fix (live on main):** those 404s now land on the real page.
+- New noindex redirect stubs (meta refresh + JS replace + canonical, GoatCounter kept): /remove-bg-shutting-down/, /remove-bg-alternative/, /craft-fair-qr-code/, /wedding-qr-code/, /qr-code-that-never-expires/. New pages only; nothing renamed; not in sitemaps (noindex).
+- 404.html: a small script that, for any single-segment path, HEAD-checks /peelo/<slug>/ then /foreverqr/<slug>/ and redirects if one exists (keeps query/hash). Covers every current and future guide without a list.
+- Tested with a local server that serves 404.html for missing paths (like Pages): all 5 stubs + 2 unstubbed guide slugs redirect correctly, true 404s stay, no page errors. site_check: 42 pages, 38 sitemap URLs, OK.
+
+**This week's three target topics:**
+1. **Tue (Peelo): "Canva background remover is Pro-only — free alternative" guide.** Why: remove.bg is now Canva's and closed on 1 Dec, so ex-remove.bg users land in Canva, where (per several blogs) BG Remover needs Pro. That's the live post-shutdown search intent; the existing shut-down/alternative pages cover remove.bg, not Canva. Must open Canva's own pricing/help page first and quote only what it says (whether BG Remover is Pro-only, any free trial). If Canva's pages can't be opened, fall back to "Facebook Marketplace listing photos" only if Facebook's help page opens; otherwise do a different verified topic. (Note: Friday's "Shopify product photos" idea is already covered by /peelo/remove-background-shopify-product-photos/ — don't duplicate.)
+2. **Wed (ForeverQR): "How to check a QR code before you scan it."** Why: the scanning side of the safety guide; ForeverQR's scanner already flags risky links (http, punycode, raw IP, @ trick, shorteners — verify each in foreverqr/js/app.js before naming it). Pairs with the FTC sticker-over warning already cited. Link from are-qr-code-generators-safe.
+3. **Thu (improve): strengthen the pages that actually get visits.** Car photo, LinkedIn headshot, remove-bg-alternative and Amazon white bg are the only guides with >1 visit. Check facts/dates, make the "Open Peelo with these settings" CTA obvious above the fold, and add 2–3 related links each. Also check why no cutout-done/download events have ever been recorded (events added 4 Nov): confirm in peelo/js that track() fires them (read only; any JS change needs a ?stub=1 test, segment.js stays untouched).
+
+**Strategy note:** with ~1–10 visits a week, distribution beats more pages. The highest-value thing this week is still Vedant posting the ready threads (Dec 11 #1 Shopify Community, #2 Adobe Track QR) and a disclosed maker post on Shopify Community.
+
+**Backlog:** Peelo craft/maker guide; Facebook Marketplace photos; BatchBG side-by-side test; yard sale sign (spring); Blur preset chip (JS, needs approval).
+
+**Needs Vedant:** (1) If you shared guide links anywhere without the /peelo/ or /foreverqr/ part (launch kit, a post, a profile), fix them at the source; they now redirect anyway. (2) Post Dec 11 threads 1–2. Still open: iPhone Peelo fix (segment.js), $9 vs $19 decision.

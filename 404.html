@@ -27,6 +27,20 @@ li{margin:6px 0}
     <li><a href="/">Hyphenatesi home and all guides</a></li>
   </ul>
 </div>
+<script>
+// A guide linked without its /peelo/ or /foreverqr/ prefix: send it to the real page if one exists.
+(function(){
+  var m = location.pathname.match(/^\/([a-z0-9-]+)\/?$/);
+  if (!m) return;
+  var tries = ["/peelo/" + m[1] + "/", "/foreverqr/" + m[1] + "/"];
+  (function next(i){
+    if (i >= tries.length) return;
+    fetch(tries[i], {method: "HEAD"}).then(function(r){
+      if (r.ok) location.replace(tries[i] + location.search + location.hash); else next(i + 1);
+    }).catch(function(){ next(i + 1); });
+  })(0);
+})();
+</script>
 <script data-goatcounter="https://hyphenatesi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
