@@ -643,3 +643,21 @@ Takeaway for Monday: traffic is tiny; guides are getting single-digit visits. Di
 **Backlog:** Peelo craft/maker guide; Facebook Marketplace photos; BatchBG side-by-side test; yard sale sign (spring); Blur preset chip (JS, needs approval).
 
 **Needs Vedant:** (1) If you shared guide links anywhere without the /peelo/ or /foreverqr/ part (launch kit, a post, a profile), fix them at the source; they now redirect anyway. (2) Post Dec 11 threads 1–2. Still open: iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-15 (Tue) — New Peelo guide: Is Canva's Background Remover free?
+
+**Published:** https://hyphenatesi.com/peelo/canva-background-remover-free-alternative/ (~770 words). Targets "canva background remover free" from ex-remove.bg users who land in Canva.
+- **Monday's premise was partly wrong:** it is not simply "Pro-only". Canva's help page says paid plans; its feature page says "a limited number of free high-resolution downloads" (no number). The guide quotes both. Don't write "Pro-only" anywhere.
+- Other sourced facts: photos under 9 MB; results above 10 MP downscaled to 10 MP; up to 50 images at a time; transparent design download not on Canva Free. Peelo's 16 MP vs Canva's 10 MP is a real, citable difference.
+- Not verified: Canva's pricing page (fetch blocked) and, first-hand, whether an uploaded transparent PNG keeps transparency in Canva (only getPNG, a competitor, says so). The page says both plainly.
+- Linked from: homepage hub, Peelo #guides, remove-bg-alternative, remove-bg-shutting-down, make-background-transparent.
+
+**Also updated:** the Canva facts on remove-bg-alternative and remove-bg-shutting-down (limited free downloads, 10 MP cap; sources now canva.com instead of canva.cn). Sitemap lastmods.
+
+**Checks:** site_check OK (43 pages, 39 sitemap URLs). CTA preset tested with ?stub=1: transparent PNG downloads, no page errors. No JS changed.
+
+**Metrics (GoatCounter):** 7–13 Dec 1 visit (Vinted guide); 14–15 Dec (to ~7am ET) 0.
+
+**Next:** Wed — "How to check a QR code before you scan it" (verify each scanner warning in foreverqr/js/app.js first). Thu — as planned Monday. Friday idea: look for threads asking how to remove a background on Canva Free.
+
+**Needs Vedant:** nothing new. Optional 2-minute check: upload a Peelo PNG to a free Canva account and confirm the transparency holds, so the guide can say we tested it. Still open: post Dec 11 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.

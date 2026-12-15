@@ -31,7 +31,7 @@ body="""
 <h2>Where to go next</h2>
 <p>It depends on how you used remove.bg:</p>
 <ul>
-<li><strong>You already pay for Canva:</strong> Canva's Background Remover is the official destination and is included with paid Canva plans.</li>
+<li><strong>You already pay for Canva:</strong> Canva's Background Remover is the official destination and is included with paid Canva plans. On a free account, see <a href="../canva-background-remover-free-alternative/">what Canva gives you free</a>.</li>
 <li><strong>You want something free with no account:</strong> an in-browser tool like <a href="../">Peelo</a> removes backgrounds at your photo's full resolution, with no signup, credits or watermark. Your photo is processed on your device and never uploaded.</li>
 <li><strong>You process batches of product photos:</strong> look for batch support and check the price per photo. Peelo's batch mode is free for 3 photos at a time, and Batch Pro handles up to 200 per run for a one-time $19, with no subscription.</li>
 <li><strong>You sell on eBay, Poshmark, Mercari, Depop or other marketplaces:</strong> the platform's rules matter more than the tool. We've written up <a href="../ebay-white-background-photos/">white background eBay photos</a>, <a href="../poshmark-cover-photo-background/">Poshmark's new 3:4 cover photos</a>, <a href="../mercari-listing-photos-background/">Mercari listing photos</a> (where a blurred background may beat white), <a href="../depop-photo-background/">square Depop photos</a> and <a href="../white-background-amazon-product-photo/">Amazon main images</a>.</li>
@@ -53,16 +53,17 @@ steps=[
 faqs=[
 ("When did remove.bg shut down?", "remove.bg's pricing page said the standalone website would no longer be available from 1 December 2026 at 9:00am CET, and that background removal was moving to Canva."),
 ("What happened to my remove.bg credits or subscription?", "According to Photoroom's summary of remove.bg's FAQ, unused pay-as-you-go credits expired on 1 December 2026, subscriptions ended that day, and annual plans get a pro-rata refund for unused time. Contact remove.bg or Canva support about anything missing."),
-("Will I need a Canva account?", "To use Canva's background remover, yes. Canva says its Background Remover is included with paid Canva plans. Independent tools like Peelo need no account."),
+("Will I need a Canva account?", "To use Canva's background remover, yes. Canva's help centre says its Background Remover is included with paid plans, and its feature page mentions a limited number of free downloads. Independent tools like Peelo need no account."),
 ("Is there a free remove.bg replacement with no signup?", "Yes. Peelo is free for single photos at full resolution, with no account, credits or watermark, and processes images in your browser without uploading them."),
 ("Can I still remove backgrounds in bulk?", "Yes. Peelo's batch mode handles 3 photos at a time for free, or up to 200 per run with Batch Pro for a one-time $19."),
 ],
 sources=[
 ("remove.bg pricing page (shutdown notice)", "https://www.remove.bg/pricing", "“The standalone website will no longer be available from 1 December 2026 at 9:00am CET.”"),
 ("Photoroom: remove.bg shutting down (29 Oct 2026)", "https://www.photoroom.com/blog/remove-bg-shutting-down", "competitor's summary of remove.bg's FAQ: credits expire 1 Dec, subscriptions end with refunds, API moves to Leonardo.ai, invoices not downloadable afterwards"),
-("Canva Help: Background Remover", "https://www.canva.cn/en/help/background-remover-cn/", "“Background Remover is included with paid plans.”"),
+("Canva Help: Remove photo and video backgrounds", "https://www.canva.com/help/background-remover/", "available with paid plans; photos above 10MP downscaled to 10MP"),
+("Canva: Background Remover feature page", "https://www.canva.com/features/background-remover/", "“a limited number of free high-resolution downloads”"),
 ],
-checked="19 November 2026 (remove.bg's own pricing page: 29 October 2026)",
+checked="19 November 2026 (remove.bg's own pricing page: 29 October 2026; Canva: 15 December 2026)",
 ),
 # ---------------------------------------------------------------------------------------------
 dict(
@@ -553,5 +554,80 @@ sources=[
 ("Vinted help: How to take photos of branded items", "https://www.vinted.co.uk/help/601", "front of the entire item first, then the back, labels/tags/codes, at least 3 detail close-ups, proof of purchase; good natural lighting; listings may be hidden or deleted if photos don't show authenticity"),
 ],
 checked="8 December 2026",
+),
+# ---------------------------------------------------------------------------------------------
+dict(
+slug="canva-background-remover-free-alternative",
+title="Canva Background Remover: Is It Free? What to Use Instead",
+og_title="Is Canva's Background Remover free? What its help pages say, and a free alternative",
+description="Canva's help page says Background Remover is for paid plans; its feature page offers limited free downloads. What that means, and a free way to do it.",
+crumb="Canva background remover, free?",
+h1="Is Canva's Background Remover free? What to do on a free account",
+lede="Mostly no. Canva's help centre says Background Remover is for paid plans, and downloading a design with a transparent background is too. Canva's feature page does mention a limited number of free downloads. If you only need the background gone, you can do that part free elsewhere and still use the result in Canva.",
+cta=dict(href="?bg=transparent", label="Make a transparent PNG free", note="Full resolution up to 16 MP, no account. Your photo isn't uploaded."),
+body="""
+<h2>What Canva's own pages say</h2>
+<p>Canva's pages don't quite agree with each other, so here is each one as we read it on 15 December 2026:</p>
+<ul>
+<li><strong>Help centre, Background Remover:</strong> "Background Remover is available with paid plans." It doesn't mention any free uses.</li>
+<li><strong>Feature page, Background Remover:</strong> "you can try the background remover with a limited number of free high-resolution downloads", with a paid plan needed for unlimited downloads. It doesn't say how many are free.</li>
+<li><strong>Help centre, transparent downloads:</strong> on Canva Free, "Downloading with a transparent background is a premium feature available on paid and eligible Education or Nonprofit plans."</li>
+</ul>
+<p>So a free account may get you a few cutouts, but don't plan a batch of work around it. We couldn't open Canva's pricing page, so check there for what your plan includes today.</p>
+
+<h2>Two limits worth knowing even if you pay</h2>
+<p>Canva's help page also lists these limits for photos:</p>
+<ul>
+<li><strong>File size:</strong> it "only works for photos under 9MB in size".</li>
+<li><strong>Resolution:</strong> a photo above 10 megapixels is "downscaled to 10MP after removing its background".</li>
+</ul>
+<p>For a social post, neither matters. For a large print or a tightly cropped product photo, they can.</p>
+
+<h2>Canva or Peelo: which one fits?</h2>
+<div class="table-wrap">
+<table class="compare-table">
+<thead><tr><th></th><th>Peelo</th><th>Canva Background Remover</th></tr></thead>
+<tbody>
+<tr><th>Cost</th><td>Free for single photos</td><td>Paid plans; the feature page mentions a limited number of free downloads</td></tr>
+<tr><th>Transparent PNG</th><td>Free</td><td>Paid and eligible Education or Nonprofit plans, for designs</td></tr>
+<tr><th>Largest result</th><td>16 MP</td><td>10 MP</td></tr>
+<tr><th>Several photos</th><td>3 at a time free; up to 200 with Batch Pro, a one-time purchase</td><td>Up to 50 uploaded images at a time</td></tr>
+<tr><th>Video</th><td>No, photos only</td><td>Yes, for videos under 10 minutes</td></tr>
+<tr><th>Text, templates, layouts</th><td>No</td><td>Yes, it's a full design editor</td></tr>
+</tbody>
+</table>
+</div>
+<p>If you already pay for Canva, use its remover. It's one click inside the design you're working on, and Peelo won't save you anything. Peelo makes sense if you're on Canva Free, you'd be upgrading only for this one button, or you'd rather not upload the photo.</p>
+
+<h2>Using the cutout in a free Canva design</h2>
+<p>Canva accepts PNG uploads, so you can cut the subject out first and then add it to your design like any other image. A competing tool's guide, from getPNG, reports that Canva keeps the transparency of an uploaded PNG. We haven't tested that on every plan, so try one image before you prepare twenty.</p>
+<p>The finished design is a separate question. If it has a background (a flyer, a post, a thumbnail), a normal PNG or JPG download is all you need. If the <em>whole design</em> has to be transparent, such as a logo with text, that's the paid download option described above.</p>
+
+<h2>Where Peelo struggles</h2>
+<p>Peelo runs an open-source model on your own device. It's good with one clear subject: a product, a person, a pet, a mug. Wispy hair, glass and crowded scenes are harder, and you may need the erase and restore brush. The first run also downloads the model (about 91 MB), so start on Wi-Fi.</p>
+""",
+steps_title="How to remove a background free, then use it in Canva",
+steps=[
+"<strong>Open <a href=\"../?bg=transparent\">Peelo with a transparent background</a></strong> and add your photo. There's no sign-up.",
+"<strong>Check the edges</strong> with the before/after slider. Use <em>Refine edges</em> to erase leftovers or restore anything that got clipped.",
+"<strong>Download PNG.</strong> Don't pick JPG here, because JPG can't store transparency.",
+"<strong>In Canva, upload the PNG</strong> and place it on your design. Check that the area around the subject is see-through.",
+"<strong>Download the design</strong> as a normal PNG or JPG.",
+],
+faqs=[
+("Is Canva's Background Remover free?", "Canva's help centre says it's available with paid plans. Canva's feature page says you can try it with a limited number of free high-resolution downloads, without saying how many. For regular use, expect to need a paid plan."),
+("Can I download a transparent PNG from Canva Free?", "Not for a design. Canva's help centre calls downloading with a transparent background a premium feature, available on paid and eligible Education or Nonprofit plans."),
+("Does Canva reduce image quality when it removes a background?", "Only for large photos, according to its help page: anything above 10 megapixels is downscaled to 10 megapixels, and the photo has to be under 9 MB."),
+("Didn't remove.bg use to do this free?", "remove.bg's standalone website closed on 1 December 2026 and background removal moved into Canva. Our <a href=\"../remove-bg-shutting-down/\">remove.bg shutdown page</a> covers what happened to credits and plans."),
+("Is Peelo connected to Canva?", "No. Peelo is independent and has no Canva plug-in. You download a file from Peelo and upload it to Canva yourself."),
+],
+sources=[
+("Canva Help: Remove photo and video backgrounds", "https://www.canva.com/help/background-remover/", "paid plans; photos under 9MB; above 10MP downscaled to 10MP; up to 50 images at a time; videos under 10 minutes"),
+("Canva: Background Remover feature page", "https://www.canva.com/features/background-remover/", "“a limited number of free high-resolution downloads”"),
+("Canva Help: Download design with transparent background", "https://www.canva.com/en_in/help/transparent-background/", "a premium feature on Canva Free"),
+("Canva: Image uploader", "https://www.canva.com/features/image-upload/", "supports JPG, PNG and SVG images"),
+("getPNG: Remove a background in Canva", "https://getpng.app/guides/remove-background-in-canva", "a competing tool; reports that Canva keeps the transparency of an uploaded PNG"),
+],
+checked="15 December 2026",
 ),
 ]

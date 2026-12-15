@@ -27,7 +27,7 @@ body="""
 <table class="compare-table">
 <thead><tr><th></th><th>Peelo</th><th>remove.bg (closed 1 Dec 2026)</th><th>Canva Background Remover</th><th>Photoroom</th></tr></thead>
 <tbody>
-<tr><th>Full-resolution download</th><td>Free (up to 16 MP)</td><td>Credits or subscription</td><td>Included with paid Canva plans</td><td>Paid plan for full quality; the free plan has limits</td></tr>
+<tr><th>Full-resolution download</th><td>Free (up to 16 MP)</td><td>Credits or subscription</td><td>Paid Canva plans, photos over 10 MP reduced to 10 MP; a limited number of free downloads, per <a href="../canva-background-remover-free-alternative/">Canva's pages</a></td><td>Paid plan for full quality; the free plan has limits</td></tr>
 <tr><th>Account needed</th><td>No</td><td>Yes, for HD</td><td>Yes</td><td>Yes, for most features</td></tr>
 <tr><th>Is your photo uploaded?</th><td>No. It's processed on your device</td><td>Yes (server)</td><td>Yes (server)</td><td>Yes (server)</td></tr>
 <tr><th>Batch</th><td>3 photos free; up to 200 per run with Batch Pro ($19 once, no subscription)</td><td>Yes (paid)</td><td>Check Canva's current features</td><td>Yes, on paid plans</td></tr>
@@ -63,16 +63,17 @@ faqs=[
 ("When did remove.bg shut down?", "remove.bg's pricing page said its standalone service would end on 1 December 2026 and move into Canva. See our shutdown page for what was reported about credits, plans and the API."),
 ("Is Peelo really free at full resolution?", "Yes. Single images download free at the original resolution, up to 16 megapixels, with no account, credits or watermark. Processing happens on your device, so there's no server cost to pass on. Batch mode is free for 3 photos at a time; Batch Pro ($19 once) handles up to 200 per run."),
 ("Is the quality as good as remove.bg?", "For most photos it's close. Peelo runs a high-resolution open-source model (IS-Net) on your device and automatically removes leftover background text and specks. Large server models can still do better on very fine hair, glass and crowded scenes; the erase and restore brush fixes what's left."),
-("Do I need a Canva account to keep removing backgrounds?", "Only if you want to use Canva's tool. Canva's help centre says its Background Remover is included with paid plans. Peelo is independent and needs no account."),
+("Do I need a Canva account to keep removing backgrounds?", "Only if you want to use Canva's tool. Canva's help centre says its Background Remover is included with paid plans, and its feature page mentions a limited number of free downloads. Peelo is independent and needs no account."),
 ("Does Peelo have an API?", "No. Peelo is a browser tool. If you used remove.bg's API, Photoroom's summary of remove.bg's FAQ says API access moves to Leonardo.ai."),
 ],
 sources=[
 ("remove.bg pricing page (shutdown notice)", "https://www.remove.bg/pricing", "stated the standalone service would end 1 December 2026 and move to Canva"),
-("Canva Help: Background Remover", "https://www.canva.cn/en/help/background-remover-cn/", "“Background Remover is included with paid plans.”"),
+("Canva Help: Remove photo and video backgrounds", "https://www.canva.com/help/background-remover/", "available with paid plans; photos above 10MP downscaled to 10MP"),
+("Canva: Background Remover feature page", "https://www.canva.com/features/background-remover/", "“a limited number of free high-resolution downloads”"),
 ("Photoroom: remove.bg shutting down (29 Oct 2026)", "https://www.photoroom.com/blog/remove-bg-shutting-down", "competitor's summary of remove.bg's FAQ: credits expire 1 Dec, invoices not downloadable afterwards"),
 ("Photoroom background remover: free vs Pro (Closo, 2026)", "https://closo.co/blogs/beginner-guides-how-tos/photoroom-background-remover", "third-party summary of free-plan export limits and Pro batch mode; confirm on photoroom.com"),
 ],
-checked="19 November 2026 (remove.bg's own pricing page: 29 October 2026)",
+checked="19 November 2026 (remove.bg's own pricing page: 29 October 2026; Canva: 15 December 2026)",
 ),
 # ---------------------------------------------------------------------------------------------
 dict(

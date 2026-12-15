@@ -3,11 +3,13 @@ gen_guides.py renders these above the full guide list and fails if a slug doesn'
 R = {
     "remove-bg-alternative": [
         ("remove-bg-shutting-down", "what happened to credits, invoices and the API"),
+        ("canva-background-remover-free-alternative", "what Canva's remover costs and where free accounts stop"),
         ("remove-background-full-resolution-free", "why Peelo can export full resolution without charging"),
         ("remove-background-without-uploading", "how in-browser processing works and how to verify it"),
     ],
     "remove-bg-shutting-down": [
         ("remove-bg-alternative", "Peelo, Canva and Photoroom compared side by side"),
+        ("canva-background-remover-free-alternative", "if you landed in Canva and hit the paid plan"),
         ("bulk-background-remover", "if you relied on remove.bg for batches"),
         ("ebay-white-background-photos", "if you used remove.bg for marketplace listing photos"),
     ],
@@ -69,6 +71,7 @@ R = {
     "make-background-transparent": [
         ("remove-white-background", "if your background is plain white"),
         ("transparent-background-logo", "if it's a logo or flat artwork"),
+        ("canva-background-remover-free-alternative", "if you need the PNG for a Canva design"),
         ("remove-background-full-resolution-free", "why your PNG stays at full resolution"),
     ],
     "remove-white-background": [
@@ -105,5 +108,10 @@ R = {
         ("poshmark-cover-photo-background", "a 3:4 portrait cover for the same item on Poshmark"),
         ("bulk-background-remover", "the same background on several first photos at once"),
         ("ebay-white-background-photos", "a white square for the same item on eBay"),
+    ],
+    "canva-background-remover-free-alternative": [
+        ("remove-bg-alternative", "Peelo, Canva and Photoroom compared side by side"),
+        ("make-background-transparent", "more on getting a clean transparent PNG"),
+        ("transparent-background-logo", "if the thing you're cutting out is a logo"),
     ],
 }
