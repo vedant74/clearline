@@ -661,3 +661,21 @@ Takeaway for Monday: traffic is tiny; guides are getting single-digit visits. Di
 **Next:** Wed — "How to check a QR code before you scan it" (verify each scanner warning in foreverqr/js/app.js first). Thu — as planned Monday. Friday idea: look for threads asking how to remove a background on Canva Free.
 
 **Needs Vedant:** nothing new. Optional 2-minute check: upload a Peelo PNG to a free Canva account and confirm the transparency holds, so the guide can say we tested it. Still open: post Dec 11 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-16 (Wed) — New ForeverQR guide: How to check a QR code before you open it
+
+**Published:** https://hyphenatesi.com/foreverqr/check-qr-code-before-scanning/ — "How to Check if a QR Code Is Safe Before You Open It" (~840 words). The scanning side of are-qr-code-generators-safe: see the link from camera/photo/screenshot, find the real website name, what each scanner warning means, stickers on signs, what to do after a bad one. CTA opens the scanner tab (#scan).
+- Sources opened (stored copies, via the fetch agent): FTC alert of 3 Sep 2026 (parking-meter stickers; preview the link, check spelling; recovery steps) and Apple Support 102680 (tap the link to open). The FTC's Dec 2023 alert could not be opened today, so it isn't cited on the new page; generators-safe still cites it from 9 Dec.
+- Scanner claims tested with 12 generated codes through Upload image: http, punycode, raw IP, "@" and bit.ly all warn; Wi-Fi/contact/SMS/phone/text are identified; nothing opened and no image was sent anywhere.
+- **Gap found:** the scanner gives no warning for a trusted name used as a subdomain (yourcity.gov.parking-pay.example), and it highlights the whole host rather than the registered domain. The guide says so plainly.
+- Linked from: homepage hub, ForeverQR guide list, "More guides" on all ForeverQR guides, related links on generators-safe and why-did-my-qr-code-stop-working. Sitemap lastmods updated.
+
+**Checks:** site_check OK (44 pages, 40 sitemap URLs). CTA opens the scanner, no page errors. No JS changed.
+
+**Metrics (GoatCounter):** 14–16 Dec (to ~7am ET): nothing recorded.
+
+**Ideas:** (1) scanner: highlight only the registered domain, or warn when a well-known ending (.gov, .com) appears mid-host (small JS change in foreverqr/js/app.js; needs care with endings like .co.uk). (2) Friday: look for "is this QR code safe" threads; the guide gives a useful answer.
+
+**Next:** Thu — as planned Monday: strengthen car photo, LinkedIn headshot, remove-bg-alternative and Amazon white bg (facts, CTA above the fold, related links), and find out why no cutout-done/download events have been recorded.
+
+**Needs Vedant:** nothing new. Still open: post Dec 11 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
