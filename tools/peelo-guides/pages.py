@@ -13,12 +13,12 @@ h1="A free remove.bg alternative that never uploads your photos",
 lede="remove.bg's own pricing page said its standalone service would end on <strong>1 December 2026</strong> and move into Canva. If you used it for quick cutouts, here's an honest look at your options, including where this free tool is weaker.",
 cta=dict(href="", label="Remove a background now", note="Free, full resolution, no account. The AI runs in your browser."),
 body="""
-<h2>What's happening with remove.bg</h2>
+<h2>What happened to remove.bg</h2>
 <p>remove.bg's pricing page stated that the standalone remove.bg service would end on 1 December 2026 and that background removal would move into Canva. Photoroom's summary of remove.bg's FAQ reports that unused pay-as-you-go credits expired on 1 December and invoices can't be downloaded afterwards; our <a href="../remove-bg-shutting-down/">shutdown page</a> has the details.</p>
 <p>If you only need to cut a subject out of a photo now and then, you don't need a new subscription. Most people fall into one of three groups:</p>
 <ul>
 <li><strong>Already on Canva Pro or Teams:</strong> use Canva's Background Remover. It's included with paid plans, and it's where remove.bg went.</li>
-<li><strong>Doing product photos in volume:</strong> look at Photoroom or another tool with batch editing. Check its current pricing for full-resolution exports.</li>
+<li><strong>Doing product photos in volume:</strong> look at Photoroom or another tool with batch editing. Its free plan stops at 100 exports a month, so price up the paid plan for your volume. For simple cutouts, Peelo's paid Batch Pro does up to 200 photos per run (3 at a time are free).</li>
 <li><strong>Doing the occasional cutout, or needing privacy:</strong> use a free in-browser tool like Peelo. Nothing is uploaded and there's no account.</li>
 </ul>
 
@@ -27,16 +27,16 @@ body="""
 <table class="compare-table">
 <thead><tr><th></th><th>Peelo</th><th>remove.bg (closed 1 Dec 2026)</th><th>Canva Background Remover</th><th>Photoroom</th></tr></thead>
 <tbody>
-<tr><th>Full-resolution download</th><td>Free (up to 16 MP)</td><td>Credits or subscription</td><td>Paid Canva plans, photos over 10 MP reduced to 10 MP; a limited number of free downloads, per <a href="../canva-background-remover-free-alternative/">Canva's pages</a></td><td>Paid plan for full quality; the free plan has limits</td></tr>
+<tr><th>Full-resolution download</th><td>Free (up to 16 MP)</td><td>Credits or subscription</td><td>Paid Canva plans, photos over 10 MP reduced to 10 MP; a limited number of free downloads, per <a href="../canva-background-remover-free-alternative/">Canva's pages</a></td><td>Web app: up to 2000 × 2000 px free, 4096 × 4096 px on paid plans. Free plan: 25 exports a week, 100 a month</td></tr>
 <tr><th>Account needed</th><td>No</td><td>Yes, for HD</td><td>Yes</td><td>Yes, for most features</td></tr>
 <tr><th>Is your photo uploaded?</th><td>No. It's processed on your device</td><td>Yes (server)</td><td>Yes (server)</td><td>Yes (server)</td></tr>
-<tr><th>Batch</th><td>3 photos free; up to 200 per run with Batch Pro ($19 once, no subscription)</td><td>Yes (paid)</td><td>Check Canva's current features</td><td>Yes, on paid plans</td></tr>
+<tr><th>Batch</th><td>3 photos free; up to 200 per run with Batch Pro ($19 once, no subscription)</td><td>Yes (paid)</td><td>Check Canva's current features</td><td>Yes; each image counts toward the plan's export limit</td></tr>
 <tr><th>Manual touch-up</th><td>Erase and restore brush</td><td>Erase and restore</td><td>Erase and restore brush</td><td>Yes</td></tr>
 <tr><th>Quality notes</th><td>On-device IS-Net model at 1024 px, plus automatic clean-up of leftover background text and specks. Strong on single clear subjects; fine hair, glass and crowded scenes are the hardest cases</td><td>Large server model, strong on hair</td><td>Large server model</td><td>Large server model, tuned for products</td></tr>
 </tbody>
 </table>
 </div>
-<p class="fine">Accurate as far as we could check on 29 October 2026. Prices and plans change, so confirm on each vendor's pricing page before you buy anything.</p>
+<p class="fine">Photoroom limits checked 17 December 2026, Canva 15 December, remove.bg 29 October (before it closed). Prices and plans change, so confirm on each vendor's pricing page before you buy anything.</p>
 
 <h2>Where Peelo is genuinely good, and where it isn't</h2>
 <p>Peelo runs an open-source segmentation model (IS-Net, Apache-2.0) directly in your browser, on your graphics chip when the browser supports WebGPU. The model looks at a 1024 × 1024 copy of your photo; a clean-up pass then drops leftover background text and specks, which most background removers leave behind, and the mask is applied to your <em>original</em> pixels. Your download keeps the full resolution of the photo you added.</p>
@@ -71,9 +71,10 @@ sources=[
 ("Canva Help: Remove photo and video backgrounds", "https://www.canva.com/help/background-remover/", "available with paid plans; photos above 10MP downscaled to 10MP"),
 ("Canva: Background Remover feature page", "https://www.canva.com/features/background-remover/", "“a limited number of free high-resolution downloads”"),
 ("Photoroom: remove.bg shutting down (29 Oct 2026)", "https://www.photoroom.com/blog/remove-bg-shutting-down", "competitor's summary of remove.bg's FAQ: credits expire 1 Dec, invoices not downloadable afterwards"),
-("Photoroom background remover: free vs Pro (Closo, 2026)", "https://closo.co/blogs/beginner-guides-how-tos/photoroom-background-remover", "third-party summary of free-plan export limits and Pro batch mode; confirm on photoroom.com"),
+("Photoroom Help: Image resolution limits for exports", "https://help.photoroom.com/en/articles/4566301-image-resolution-limits-for-exports", "web app: 2000 × 2000 px on Free, 4096 × 4096 px on paid plans outside Batch Mode; phone apps have their own limits"),
+("Photoroom Help: Export limit", "https://help.photoroom.com/en/articles/15284788-export-limit", "Free: 25 a week, 100 a month; each batch image counts as one export"),
 ],
-checked="19 November 2026 (remove.bg's own pricing page: 29 October 2026; Canva: 15 December 2026)",
+checked="19 November 2026 (remove.bg's own pricing page: 29 October 2026; Canva: 15 December 2026; Photoroom's limits: 17 December 2026)",
 ),
 # ---------------------------------------------------------------------------------------------
 dict(
@@ -91,10 +92,11 @@ body="""
 <li><strong>Pure white background, RGB 255, 255, 255.</strong> Off-white, light grey or a slightly warm white from your lightbox doesn't count.</li>
 <li><strong>The product fills about 85% of the frame.</strong> Big margins make your thumbnail look smaller than competitors'.</li>
 <li><strong>At least 1000 pixels on the longest side</strong> is recommended so shoppers can zoom. Smaller images are accepted down to a lower minimum, but they lose zoom.</li>
-<li><strong>JPEG is preferred.</strong> PNG, TIFF and non-animated GIF are also accepted.</li>
+<li><strong>JPEG is the usual choice.</strong> PNG and TIFF are also accepted.</li>
 <li><strong>Only the product.</strong> No added text, logos, watermarks or props that aren't included in the sale.</li>
+<li><strong>The file name counts too.</strong> A post from Amazon's account on its seller forum says the name must include the product identifier (ISBN, UPC, EAN or JAN) and end in .jpg, .tif or .png. Rename the file after you download it from Peelo.</li>
 </ul>
-<p>Secondary images (lifestyle shots, infographics) have looser rules. This guide covers the main image, which is where most suppressed listings come from.</p>
+<p>Secondary images (lifestyle shots, infographics) have looser rules. This guide covers the main image.</p>
 
 <h2>Why "almost white" gets flagged</h2>
 <p>A photo of a product on white card almost never has a white background in the file. The camera reads it as something like RGB 240, 238, 235, with a gradient toward the corners. Turning up brightness pushes the product's own highlights to white too. The reliable fix is to cut the product out and put it on a fresh canvas filled with exactly 255, 255, 255. Peelo's Marketplace photo mode does exactly that, and the JPG it exports has a true white background.</p>
@@ -124,10 +126,12 @@ faqs=[
 ("Is Peelo's white background exactly RGB 255, 255, 255?", "Yes. In Marketplace photo mode the canvas is filled with #FFFFFF before the product is placed, and the JPG export keeps that pure white background. The soft edge pixels around the product blend from the product into white, as they would in a studio shot."),
 ("Should I upload PNG or JPG to Amazon?", "Amazon prefers JPEG for product images. Use the JPG download for the main image. Keep a transparent PNG only if you'll be compositing the product elsewhere."),
 ("Why is my output smaller than 1000 pixels?", "Peelo builds the square from your original pixels and doesn't upscale. If the product is small in the photo, the square will be small. Shoot closer or at a higher resolution so the product spans at least 850 px in the original."),
-("Can I add a drop shadow?", "Not yet. A shadow isn't required for the main image, and many top listings use a clean cut-out on white."),
+("Can I add a drop shadow?", "Not yet. A shadow isn't on the list of main image requirements; a clean cut-out on white is fine."),
 ],
+checked="26 October 2026 (Amazon's forum post: 17 December 2026)",
 sources=[
 ("Amazon Seller Central: Product image requirements (G1881)", "https://sellercentral.amazon.com/help/hub/reference/external/G1881", "official; sign-in may be required"),
+("Amazon Seller Forums: Product Image Requirements and Best Practices", "https://sellercentral.amazon.com/seller-forums/discussions/t/13af96ea-6b07-4bf9-8dbe-a13292c2e3b1", "post by TaylorR_Amazon: pure white RGB 255,255,255; 85% or more of the frame; 1000 px minimum for zoom; JPEG, TIFF or PNG; file name rule"),
 ("Photoroom: Amazon product image requirements", "https://www.photoroom.com/blog/amazon-product-images", "summary of Amazon's rules: pure white RGB 255,255,255; product ~85% of frame; ≥1000 px for zoom; JPEG preferred"),
 ],
 ),
@@ -512,7 +516,15 @@ lede="Selling a car privately? A clean background makes your listing look cared-
 cta=dict(href="?bg=f2efe9", label="Open with a soft studio grey", note="A light warm grey looks like a studio floor. Switch to white or blur if you prefer."),
 body="""
 <h2>Clean background, honest photo</h2>
-<p>A background swap should tidy up the scene, not change the car. Buyers notice when listing photos hide things, and it costs trust when they arrive for a viewing. Keep the car's own pixels as they are. Peelo only changes what's behind the car. Show dents and scuffs in separate close-ups. A clean main photo plus honest detail shots sells better than a flawless-looking one.</p>
+<p>A background swap should tidy up the scene, not change the car. Buyers notice when listing photos hide things, and it costs trust when they arrive for a viewing. Keep the car's own pixels as they are. Peelo only changes what's behind the car. Show dents and scuffs in separate close-ups.</p>
+<p>Two big car sites say the same about honesty. Autotrader UK says to include photos of any damage, inside or out, "to stay honest with the buyers". CarGurus suggests putting a ruler next to a dent to show its size, and warns sellers to "resist the urge to over-edit". So use a swapped background for the main photo if your driveway is cluttered, and leave the rest of the set as you shot it.</p>
+
+<h2>How many photos, and which ones</h2>
+<ul>
+<li><strong>Autotrader UK:</strong> up to 100 photos per advert, and it says buyers expect to see about 20. Shoot in landscape.</li>
+<li><strong>CarGurus:</strong> at least 10, walking round the car and shooting every 45 degrees.</li>
+</ul>
+<p>Cover the front and rear corners, both sides, wheels and tyres, dashboard, seats, boot and engine bay. Interior and close-up shots need no background work at all.</p>
 
 <h2>Windows and glass</h2>
 <p>This is where every background remover struggles. Through the windows you can see the original background: a hedge or a house. The model may:</p>
@@ -536,7 +548,7 @@ body="""
 
 <h2>Shooting tips</h2>
 <ul>
-<li>Shoot on an overcast day or in open shade. Hard sun creates reflections the model may treat as background.</li>
+<li>Shoot on an overcast day or in open shade. Hard sun creates reflections the model may treat as background. CarGurus also recommends overcast light; Autotrader prefers a bright, sunny day, so if you shoot in sun, check the edges more carefully.</li>
 <li>Use the classic three-quarter front angle at headlight height, with the whole car in frame and a margin around it.</li>
 <li>Move the car away from other cars and objects so its outline is clear.</li>
 <li>Clean it first. Mud and water spots still show after a background change.</li>
@@ -551,7 +563,13 @@ steps=[
 faqs=[
 ("Why are the car's windows see-through after removing the background?", "Glass is transparent, so the model may treat the scene behind it as background. Use Refine edges, then Restore, to paint the windows back for a solid, realistic look."),
 ("My car looks like it's floating. How do I fix that?", "The cut-out removes the ground shadow. Use a light warm grey instead of pure white, keep the tyres on the bottom edge, or use the Blur background, which keeps the real ground."),
-("Is it okay to edit the background on a car listing?", "Changing the background is common, but don't alter the car itself. Show any damage in separate photos so the listing stays accurate."),
+("Is it okay to edit the background on a car listing?", "Changing the background is common, but don't alter the car itself. Show any damage in separate photos so the listing stays accurate. Check your listing site's own photo rules too."),
+("How many photos should a car listing have?", "Autotrader UK allows up to 100 and says buyers expect to see about 20. CarGurus suggests at least 10, including close-ups of any damage."),
+],
+checked="17 December 2026",
+sources=[
+("Autotrader UK: Making your advert on Autotrader", "https://www.autotrader.co.uk/content/advice/how-should-you-take-photos", "clear, distraction-free background; photos of damage; up to 100 photos, buyers expect 20"),
+("CarGurus: 5 tips for photographing a car you need to sell fast", "https://www.cargurus.com/Cars/articles/5-tips-for-photographing-a-car-you-need-to-sell-fast", "at least 10 photos, every 45 degrees; show damage with a ruler; don't over-edit"),
 ],
 ),
 # ---------------------------------------------------------------------------------------------

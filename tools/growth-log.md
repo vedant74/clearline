@@ -679,3 +679,23 @@ Takeaway for Monday: traffic is tiny; guides are getting single-digit visits. Di
 **Next:** Thu — as planned Monday: strengthen car photo, LinkedIn headshot, remove-bg-alternative and Amazon white bg (facts, CTA above the fold, related links), and find out why no cutout-done/download events have been recorded.
 
 **Needs Vedant:** nothing new. Still open: post Dec 11 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-17 (Thu) — Improve what exists: facts, sources and links on the most-visited guides
+
+**Updated:**
+- https://hyphenatesi.com/peelo/remove-bg-alternative/ — Photoroom column now uses Photoroom's own help pages (web app 2000 × 2000 px free, 4096 × 4096 px paid; Free plan 25 exports a week / 100 a month) instead of a third-party blog. Heading now past tense.
+- https://hyphenatesi.com/peelo/remove-background-car-photo/ — it had no sources. Added a "how many photos" section and FAQ, plus damage/over-editing advice, from Autotrader UK and CarGurus. Removed an unsupported "sells better" claim.
+- https://hyphenatesi.com/peelo/white-background-amazon-product-photo/ — added the file-name rule and a source from Amazon's seller forum (poster TaylorR_Amazon; the page shows no staff label). Dropped GIF (not in that post) and two unsupported claims.
+- Links: car photo from full-resolution and bulk; LinkedIn from make-transparent; remove-bg-alternative from LinkedIn. Sitemap lastmods.
+
+**Why no cutout-done/download events? Tracking is not broken.** Tested peelo/?stub=1 with a stand-in for count.js: cutout-done and download-png both fire. With ~15 tool visits ever, the likelier reasons are that few visitors finish a cutout, or that blockers stop GoatCounter. Not proven: the real count.js is blocked from here. The main CTA is already above the fold at 390 px on all four guides (y ≈ 377–409), so no layout change.
+
+**Not verified:** LinkedIn's help pages refuse automated reading, so that guide still rests on the Linearity source (content unchanged, date not bumped). remove.bg's pricing page could not be opened today, so its wording is unchanged.
+
+**Checks:** site_check OK (44 pages, 40 sitemap URLs). No JS changed.
+
+**Metrics (GoatCounter):** 10–17 Dec: 1 visit (Vinted guide).
+
+**Next:** Fri — distribution + market scan. With 1 visit a week, posting threads matters more than more page edits.
+
+**Needs Vedant:** still open: post Dec 11 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision. Optional: process one photo on the live site with no ad blocker and see whether "event-cutout-done" appears in GoatCounter.

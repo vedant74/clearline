@@ -47,6 +47,7 @@ R = {
         ("remove-background-without-uploading", "how your photo stays on your device"),
         ("remove-background-full-resolution-free", "keep your headshot sharp"),
         ("make-background-transparent", "if you'd rather place it on your own background"),
+        ("remove-bg-alternative", "how Peelo compares with Canva and Photoroom"),
     ],
     "remove-background-pet-photo": [
         ("make-background-transparent", "transparent PNGs for stickers and gifts"),
@@ -62,16 +63,19 @@ R = {
         ("remove-background-without-uploading", "what running on your device means for privacy"),
         ("remove-bg-alternative", "how this compares with paid HD downloads elsewhere"),
         ("make-background-transparent", "the simplest way to try it"),
+        ("remove-background-car-photo", "large listing photos where full size matters"),
     ],
     "bulk-background-remover": [
         ("white-background-amazon-product-photo", "the settings for Amazon main images"),
         ("ebay-white-background-photos", "the settings for eBay listings, resized to 1600 px"),
         ("remove-background-for-etsy", "the settings for Etsy listings"),
+        ("remove-background-car-photo", "windows, shadows and how many photos a car listing needs"),
     ],
     "make-background-transparent": [
         ("remove-white-background", "if your background is plain white"),
         ("transparent-background-logo", "if it's a logo or flat artwork"),
         ("canva-background-remover-free-alternative", "if you need the PNG for a Canva design"),
+        ("linkedin-headshot-background", "if it's a profile photo: framing, colours and hair"),
         ("remove-background-full-resolution-free", "why your PNG stays at full resolution"),
     ],
     "remove-white-background": [
