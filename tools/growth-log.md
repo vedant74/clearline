@@ -699,3 +699,39 @@ Takeaway for Monday: traffic is tiny; guides are getting single-digit visits. Di
 **Next:** Fri — distribution + market scan. With 1 visit a week, posting threads matters more than more page edits.
 
 **Needs Vedant:** still open: post Dec 11 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision. Optional: process one photo on the live site with no ad blocker and see whether "event-cutout-done" appears in GoatCounter.
+
+## 2026-12-18 (Fri) — Distribution + market scan
+
+**Metrics (GoatCounter):** 11–18 Dec: **0 visits**. Second week at 0–1.
+
+**Threads (Vedant posts; nothing posted by the agent).** Price read from peelo/config.js: PRO_PRICE "$19", FREE_BATCH_LIMIT 3. All opened today via the fetch agent (Adobe 1654401 was a stored copy from 16 Dec). Re-check PRO_PRICE before posting.
+
+1. **Adobe Community, "The background remover has been made premium on the free version of Adobe Express… Why???"** (asked 5 Nov 2026, 10 replies, latest 29 Nov; open; Community Manager's "correct answer" only says Adobe is testing feature access and it may not be permanent; no alternative offered): https://community.adobe.com/questions-329/the-background-remover-has-been-made-premium-on-the-free-version-of-adobe-express-which-means-i-have-to-start-paying-for-it-why-1654401
+   Best fit this week: people who just lost a free remover.
+   Suggested reply: "For anyone who just needs a cutout while this gets sorted out: I made a free background remover, Peelo (https://hyphenatesi.com/peelo/), so I'm biased. It runs in your browser (photos aren't uploaded), no account, and downloads a transparent PNG at full resolution up to 16 MP, which you can then place in your Express design as a normal image. Single photos are free; batch is 3 free at a time. Honest limit: fine hair or see-through edges sometimes need a quick touch with the erase/restore brush."
+2. **Microsoft Tech Community, "Easy way to erase background from photos on my Win11 PC?"** (asked 9 Sep 2026, 12 replies, latest visible 8 Nov; no accepted answer): https://techcommunity.microsoft.com/discussions/windows11/easy-way-to-erase-background-from-photos-on-my-win11-pc/4554800
+   Replies already name Windows Photos/Paint, CLI tools, CutItOut, toolab. Asker asks whether results are clean or need touch-up — answer that honestly.
+   Suggested reply: "Disclosure: I made Peelo (https://hyphenatesi.com/peelo/), a free remover that runs inside the browser, nothing to install and nothing uploaded. To your touch-up question: on products, people and pets with a clear outline it's usually clean straight away; flyaway hair, lace and glass are where you'll sometimes want the erase/restore brush for a few seconds. It keeps full resolution (up to 16 MP), which the built-in Photos option is fine for too if you only do the odd picture."
+3. **Microsoft Tech Community, "How can I remove bg from photo using an AI tool?"** (asked 27 Aug 2026, 10 replies; only the CLI reply read; latest reply date unknown): https://techcommunity.microsoft.com/discussions/windows10space/how-can-i-remove-bg-from-photo-using-an-ai-tool/4550781
+   Wants several photos, clean hair/edges.
+   Suggested reply: "If you'd rather not set up Python: I built Peelo (https://hyphenatesi.com/peelo/), which runs an IS-Net model in your browser, so nothing is uploaded and output stays full resolution (up to 16 MP). Batch mode does 3 photos free; unlimited batch is a one-time $19. For hair, it gets most of it; the very finest strands can need the restore brush. Walkthrough for several photos: https://hyphenatesi.com/peelo/bulk-background-remover/"
+4. **Microsoft Tech Community, "Need help to turn a link into a QR code for free"** (asked 23 Mar 2026, 9 replies; visible answer is the qrencode CLI, though the asker wanted a website): https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/need-help-to-turn-a-link-into-a-qr-code-for-free/4504987
+   Suggested reply: "If you want a website rather than a command line: I made ForeverQR (https://hyphenatesi.com/foreverqr/), free, no account, made in your browser. It only makes static codes, so the link is inside the code and can't expire or start showing ads. Tip for any generator: scan the downloaded code and check the preview shows your own link, not a short link from the generator."
+5. **Microsoft Tech Community, "Safe and easy way to generate a qr code free for website link or file?"** (asked 31 Mar 2026, 8 replies; latest unknown; visible answer is CLI tools): https://techcommunity.microsoft.com/discussions/windows11/safe-and-easy-way-to-generate-a-qr-code-free-for-website-link-or-file/4507157
+   Suggested reply: "For the link part: ForeverQR (https://hyphenatesi.com/foreverqr/), which I made, builds the code in your browser with nothing uploaded, and it's static so it never expires. For the PDF: a QR code can't hold the file itself, only a link to it, so the file has to live somewhere online (OneDrive/Google Drive 'anyone with the link'), then you make a code for that link. I wrote up how to check any generator is safe: https://hyphenatesi.com/foreverqr/are-qr-code-generators-safe/"
+- Skipped: Adobe 1546882 (Express Bulk Create; staff answered, Express-specific); Adobe 1221528 (locked); Apple 256153361 (redirects); MS 4505070 (already listed earlier).
+
+**Competitor moves:**
+- **Pixeroom** posted on Shopify Community 17 Dec ("free to start, no card"; batch background removal + resize for collection grids). No resolution or upload-vs-browser stated.
+- **CutSubject** (Shopify Community, 2 Dec): in-browser, free, no daily limit claimed, up to 6,000 px long side, HEIC input, erase/restore/edge brushes, GIF/APNG pages. On paper it matches Peelo's free single-photo offer and beats it on HEIC + resolution; Peelo's edge is the guides and the batch flow. 0 replies so far.
+- **Adobe Express** is testing moving its free background remover to Premium for some users (staff: "not necessarily permanent"). Together with remove.bg → Canva (limited free HD downloads), the two big "free" options are getting less free. Possible Tuesday guide: "Adobe Express background remover now Premium? Free alternative" — only quoting the staff post, opened live.
+- Search results for remove.bg alternatives remain wall-to-wall vendor blogs; dev.to has several maker posts (removebg-closing), another possible free channel.
+
+**Product/content ideas (ranked):**
+1. **Vedant posts thread 1 (Adobe Express) and a disclosed maker post on Shopify Community** — two competitors have done it in the last 3 weeks with 0 replies, so expectations low, but it costs 10 minutes and traffic is at 0.
+2. **HEIC input in Peelo** (iPhone photos; CutSubject has it). Feature → needs approval; check whether the browser decode path already handles it on Safari before building.
+3. **Guide: Adobe Express background remover gone Premium — free alternative** (Tue candidate).
+
+**Checks:** log-only change; site_check OK (44 pages, 40 sitemap URLs).
+
+**Needs Vedant:** post threads 1–2 (best fits). Still open: iPhone Peelo fix (segment.js), $9 vs $19 decision.
