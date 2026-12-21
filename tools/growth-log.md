@@ -735,3 +735,20 @@ Takeaway for Monday: traffic is tiny; guides are getting single-digit visits. Di
 **Checks:** log-only change; site_check OK (44 pages, 40 sitemap URLs).
 
 **Needs Vedant:** post threads 1–2 (best fits). Still open: iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-21 (Mon) — Metrics + plan
+
+**Metrics: not read today.** The page-reading tool asked for permission to open hyphenatesi.goatcounter.com, nobody was there to answer, and the request was refused. It wasn't retried by another route. So 18–21 Dec is unknown (not zero). Last known: 7–13 Dec 1 visit; 11–18 Dec 0 visits. No growing pages or queries can be named this week.
+
+**Quick fix:** https://hyphenatesi.com/peelo/ — new FAQ (visible + JSON-LD) "Can I use iPhone HEIC photos?". Until now the limit only appeared in an error after a failed upload. Sources opened: caniuse.com/heic (only Safari 17+ supports it; Chrome, Edge and Firefox don't) and Apple Support 116944 (Most Compatible setting; Preview/Photos export). Not tested with a real HEIC file, in Safari or elsewhere. Sitemap lastmod bumped.
+
+**This week's three target topics:**
+1. **Tue (Peelo): "Remove the background from an iPhone HEIC photo".** Why: resellers shoot on iPhones and Peelo's file picker doesn't list HEIC, so this answers a real blocker. Cover: convert on Mac, the iPhone camera setting, sharing (Apple only says media "might" be converted), then the cutout. Be honest that Peelo doesn't convert HEIC, and that the iPhone Safari bug report is still open: don't promise a smooth iPhone run. State only what the two sources above support.
+   - **Dropped Friday's idea, "Adobe Express background remover went Premium".** The Adobe thread couldn't be opened today, and a third-party review (lilachbullock.com, modified 10 Dec) still says it is on the free plan. Friday's note says Adobe is only testing this. Don't publish without an Adobe page that says so.
+2. **Wed (ForeverQR): "QR code on a flyer: size, placement and testing".** Why: flyers are mentioned on six existing guides, but none is about them. Focus on print size, quiet zone, contrast, a line saying what the code opens, and a test scan of a printed proof. Source any size rule; don't repeat the real-estate sign guide.
+3. **Thu (improve): post-shutdown wording and reseller links.** Link the HEIC guide from the eBay, Poshmark, Depop, Mercari and Vinted guides, and re-check the remove.bg shutdown page's credit/refund lines, which rest on Photoroom's summary.
+Fri 25 Dec is Christmas: a short scan is enough; threads will be quiet.
+
+**Checks:** site_check OK (44 pages, 40 sitemap URLs). No JS changed.
+
+**Needs Vedant:** allow the agent to open hyphenatesi.goatcounter.com. Before posting Friday's Adobe Express reply, check the thread still says the remover is Premium. Still open: post Dec 11 threads 1–2 and Dec 18 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
