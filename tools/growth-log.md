@@ -752,3 +752,20 @@ Fri 25 Dec is Christmas: a short scan is enough; threads will be quiet.
 **Checks:** site_check OK (44 pages, 40 sitemap URLs). No JS changed.
 
 **Needs Vedant:** allow the agent to open hyphenatesi.goatcounter.com. Before posting Friday's Adobe Express reply, check the thread still says the remover is Premium. Still open: post Dec 11 threads 1–2 and Dec 18 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-22 (Tue) — New Peelo guide: iPhone HEIC photos
+
+**Published:** https://hyphenatesi.com/peelo/remove-background-iphone-heic-photo/ — "How to remove the background from an iPhone photo (HEIC)" (~980 words incl. steps/FAQ/sources). Why HEIC won't open (browser support), then convert on a Mac (Preview / Photos export), on Windows (HEIF Image Extensions; import with Keep Originals off), or on the iPhone (Camera > Formats > Most Compatible), then the cutout. Says plainly that Peelo doesn't convert HEIC, HEIC in Safari is untested, and the iPhone Safari bug is still open (suggests a computer, or Fast mode).
+- Sources opened today (stored copies via the fetch agent): Apple 116944, Apple 120267, Apple Photos export guide, Microsoft "Can't view this file type" (HEIF Image Extensions free, HEVC $0.99, Windows 10). caniuse.com/heic could not be opened today (permission timeout); the page cites Monday's check (21 Dec) and says so.
+- Apple's wording on sharing/import is "might be converted"; the guide keeps the "might" and tells readers to check for .jpg.
+- Linked from: homepage hub, Peelo #guides, related lists on eBay, Poshmark, Depop, Mercari and Vinted guides (Thursday's planned HEIC links are done). Sitemap lastmods updated.
+
+**Checks:** site_check OK (45 pages, 41 sitemap URLs); sitemaps parse; CTA page (?stub=1) loads with no page errors. No JS changed.
+
+**Metrics:** not read today (GoatCounter still not reachable from here).
+
+**Next:** Wed — ForeverQR "QR code on a flyer: size, placement and testing" (as planned). Thu — re-check remove.bg shutdown page's credit/refund lines (HEIC links already done, so Thu has room for one more fix).
+
+**Idea:** Peelo HEIC support (decode HEIC in the browser, e.g. a WASM decoder, or at least add image/heic to the picker on Safari 17+). Feature → needs approval. It would let the guide's CTA work directly with iPhone files.
+
+**Needs Vedant:** nothing new. Still open: GoatCounter access, post Dec 11 and Dec 18 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.

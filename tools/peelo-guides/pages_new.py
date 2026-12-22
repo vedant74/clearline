@@ -630,4 +630,67 @@ sources=[
 ],
 checked="15 December 2026",
 ),
+# ---------------------------------------------------------------------------------------------
+dict(
+slug="remove-background-iphone-heic-photo",
+title="Remove the Background From iPhone HEIC Photos | Peelo",
+og_title="How to remove the background from an iPhone HEIC photo",
+description="iPhone HEIC photo won't open in Peelo, Chrome, Edge or Firefox? Save it as a JPG on a Mac, Windows or the iPhone, then remove the background free.",
+crumb="iPhone HEIC photos",
+h1="How to remove the background from an iPhone photo (HEIC)",
+lede="iPhones save photos as HEIC by default. Peelo can't open HEIC files, because Chrome, Edge and Firefox can't decode them. The fix takes a minute: get the photo as a JPG, then remove the background as usual. Here is how to do that on a Mac, on Windows and on the iPhone itself, using only the steps Apple and Microsoft document.",
+cta=dict(href="?bg=white&format=original", label="Open Peelo with a white background", note="Add the JPG here. Full resolution up to 16 MP; nothing is uploaded."),
+body="""
+<h2>Why a HEIC photo won't open</h2>
+<p>HEIC (also called HEIF) is the space-saving format Apple calls <em>High Efficiency</em>. Browsers have to decode an image before a web tool can work with it, and when we checked caniuse.com on 21 December 2026, only Safari 17 and later could display HEIC; Chrome, Edge and Firefox could not. Peelo works on the image inside your browser, so if your browser can't open the file, Peelo can't either. You'll see "This file couldn't be opened" instead of a cutout.</p>
+<p>Peelo's file picker lists JPG, PNG, WebP, GIF, BMP and AVIF. Even in Safari, we haven't tested HEIC files, so converting first is the reliable route.</p>
+
+<h2>Option 1: Convert on a Mac</h2>
+<p>Apple's help page on HEIF says: open the image in Preview or Photos on your Mac, "choose File &gt; Export, then choose a format such as JPEG or PNG before saving".</p>
+<ul>
+<li><strong>Preview:</strong> double-click the HEIC file, choose <em>File &gt; Export</em>, set Format to JPEG and save.</li>
+<li><strong>Photos:</strong> select the photos, choose <em>File &gt; Export &gt; Export [number] Photos</em>, set <em>Photo Kind</em> to JPEG, click Export and pick a folder. Apple's guide notes that Photos can also set the JPEG quality and size here. For listing photos, keep the full size: Peelo can shrink it later if a marketplace needs that.</li>
+</ul>
+
+<h2>Option 2: On Windows</h2>
+<p>Microsoft's support page lists two ways, both written for Windows 10:</p>
+<ul>
+<li><strong>Install the extensions.</strong> The page says to install "HEIF Image Extensions" (free) and "HEVC Video Extensions" ($0.99) from the Microsoft Store, and that "You'll need both, even if you only plan on using photos and not videos." That lets Windows open the photo; you still need to save a JPG copy before Peelo can use it.</li>
+<li><strong>Let the transfer convert it.</strong> When you import from an attached iPhone, Apple says the media "might be converted to JPEG". If it keeps arriving as HEIC, check the iPhone setting below.</li>
+</ul>
+<p>Apple's transfer page says Windows users import through the Apple Devices app and Microsoft Photos, and that with iCloud Photos on you first need the original, full-resolution photos downloaded to the iPhone.</p>
+
+<h2>Option 3: Change it on the iPhone</h2>
+<p><strong>For photos you take from now on:</strong> open <em>Settings &gt; Camera &gt; Formats</em> and tap <em>Most Compatible</em>. Apple says the camera then captures "in JPEG and H.264 formats". Choose <em>High Efficiency</em> to switch back. The catch is file size: HEIC exists to save space, so JPGs fill your storage faster.</p>
+<p><strong>For photos you already took:</strong> Apple's HEIF page has a setting under <em>Settings &gt; Apps &gt; Photos</em> for transferring to a Mac or PC: <em>Keep Originals</em> sends HEIC as is, so leave it off if you want the photos converted when you import them by USB. Sending a photo by AirDrop, Messages or email can also turn it into a JPEG, but Apple only says it "might", when the receiving device doesn't support HEIC. Check the file name ends in .jpg before you rely on it.</p>
+
+<h2>Then remove the background</h2>
+<p>Once you have a JPG, Peelo treats it like any other photo: it keeps the full resolution (up to 16 MP), runs on your own device, and adds no watermark. Batch mode takes 3 photos at a time for free, so a few listing photos can go in one go.</p>
+<p><strong>Doing it on the iPhone itself:</strong> we'd suggest a computer for now. Peelo's full-quality model is about 91 MB and needs a lot of memory, and we've had a report of it failing in Safari on iPhone; a fix is in progress. If you try it on your phone, tick <em>Fast mode</em>, which uses a 5 MB model with rougher edges.</p>
+""",
+steps_title="How to cut out an iPhone photo with Peelo",
+steps=[
+"<strong>Get a JPG copy:</strong> on a Mac, File &gt; Export as JPEG in Preview or Photos; on Windows, import with the iPhone's Keep Originals setting off, or install HEIF Image Extensions and save a JPG copy.",
+"<strong>Open <a href=\"../?bg=white&amp;format=original\">Peelo with a white background</a></strong> on your computer and add the JPG. The first run downloads the AI model once (about 91 MB).",
+"<strong>Pick a background:</strong> transparent, white, a colour or Blur.",
+"<strong>Check the edges</strong> with the before/after slider. Use <em>Refine edges</em> to restore anything clipped or erase leftovers.",
+"<strong>Download</strong> a PNG for transparency or a JPG for listings and messages.",
+],
+faqs=[
+("Why does Peelo say my iPhone photo couldn't be opened?", "It's almost always a HEIC file. Chrome, Edge and Firefox can't decode HEIC, and Peelo works on the image inside your browser, so it can't open the file either. Save it as a JPG first."),
+("How do I make my iPhone take JPG photos?", "Go to Settings &gt; Camera &gt; Formats and choose Most Compatible. Apple says the camera then captures photos in JPEG. Photos you already took stay HEIC."),
+("Does converting HEIC to JPG lose quality?", "Apple describes HEIC as a more efficient way to store images without compromising quality, so a JPG copy is usually larger for similar quality. Export at full size, and at high quality if your app asks. Peelo keeps the full resolution of whatever you give it."),
+("Can Peelo convert HEIC for me?", "No. Peelo doesn't convert HEIC today. Use Preview or Photos on a Mac, or the Windows options above."),
+("Can I use Peelo on my iPhone?", "We recommend a computer for now: there's an open report of Peelo failing in Safari on iPhone. If you try on the phone, use Fast mode, the smaller 5 MB model."),
+("Are my photos uploaded?", "No. Peelo runs in your browser on your device. The conversion steps above also happen on your own Mac, PC or iPhone."),
+],
+sources=[
+("Apple Support: Using HEIF or HEVC media on Apple devices", "https://support.apple.com/en-us/116944", "Camera &gt; Formats &gt; Most Compatible; Keep Originals under Settings &gt; Apps &gt; Photos; media “might be converted to JPEG” on import and “might automatically be shared in a more compatible format” by AirDrop, Messages or email; Preview/Photos File &gt; Export"),
+("Apple Support: Transfer photos from your iPhone or iPad", "https://support.apple.com/en-us/120267", "Mac Photos import; Windows via the Apple Devices app; download iCloud originals first; Most Compatible captures “in JPEG and H.264 formats”"),
+("Apple: Export photos on Mac (Photos User Guide)", "https://support.apple.com/guide/photos/export-photos-videos-slideshows-and-memories-pht6e157c5f/mac", "File &gt; Export &gt; Export [number] Photos; Photo Kind: JPEG, HEIC, TIFF, PNG; JPEG quality and size options"),
+("Microsoft Support: Can't view this file type", "https://support.microsoft.com/en-us/windows/apps/photos/photos-app-video-editor-error-can-t-view-this-file-type", "HEIF Image Extensions (free) and HEVC Video Extensions ($0.99); “You'll need both”; Windows 10"),
+("Can I use: HEIF/HEIC image format", "https://caniuse.com/heic", "checked 21 December 2026: Safari 17+ only; not Chrome, Edge or Firefox"),
+],
+checked="22 December 2026",
+),
 ]
