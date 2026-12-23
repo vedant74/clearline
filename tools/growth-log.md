@@ -769,3 +769,18 @@ Fri 25 Dec is Christmas: a short scan is enough; threads will be quiet.
 **Idea:** Peelo HEIC support (decode HEIC in the browser, e.g. a WASM decoder, or at least add image/heic to the picker on Safari 17+). Feature → needs approval. It would let the guide's CTA work directly with iPhone files.
 
 **Needs Vedant:** nothing new. Still open: GoatCounter access, post Dec 11 and Dec 18 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-23 (Wed) — New ForeverQR guide: QR codes on flyers
+
+**Published:** https://hyphenatesi.com/foreverqr/flyer-qr-code/ — "QR Code on a Flyer: Size, Placement & Testing" (~850 words of body text plus FAQ and sources). Covers a link that outlives the flyer, why shorter links make easier codes, a size table for handouts, flyers pinned at eye level and window/noticeboard flyers (10:1 rule, 2 cm minimum), placement (next to the call to action, a caption, a printed short address, off folds and trim edges, keep the margin), colour/paper/photocopies, a test-print checklist, and UTM counting. CTA opens the generator with type=url and the caption "Scan for details" (tested: preset applied, no page errors).
+- **Own measurement (no outside source needed):** in ForeverQR at error correction M, a 24-character URL makes a code 25 modules wide and a 134-character URL with UTM tags makes one 49 modules wide.
+- **Sources not re-opened today:** the fetch agent's permission prompt timed out again (PROVENANCE_REQUIRED) for Bitly, Scanova and Keyence. The page repeats only size and margin claims already published on the real-estate, packaging and church guides from those sources (2 cm minimum, about 10:1, four-module margin), the same reuse earlier guides did. Nothing new is claimed from them. Re-open them when fetching works again.
+- Linked from: homepage hub, ForeverQR guide list, "More guides" on all other ForeverQR guides. Added to foreverqr/sitemap.xml (lastmod 2026-12-23).
+
+**Checks:** site_check OK (46 pages, 42 sitemap URLs); sitemaps parse; checked at 390 px. No JS changed.
+
+**Metrics:** not read (GoatCounter still not reachable from here).
+
+**Next:** Thu — re-check the remove.bg shutdown page's credit/refund lines if pages can be opened; otherwise an internal-link/meta pass (e.g. link the flyer guide from real-estate, church bulletin and craft fair related lists). Fri 25 Dec — short scan only.
+
+**Needs Vedant:** web page reads keep timing out on the permission prompt in these unattended runs (goatcounter and source sites). Allow the fetch tool or those domains for this task so runs can cite fresh sources and read metrics. Still open: post Dec 11 and Dec 18 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
