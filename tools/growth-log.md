@@ -784,3 +784,22 @@ Fri 25 Dec is Christmas: a short scan is enough; threads will be quiet.
 **Next:** Thu — re-check the remove.bg shutdown page's credit/refund lines if pages can be opened; otherwise an internal-link/meta pass (e.g. link the flyer guide from real-estate, church bulletin and craft fair related lists). Fri 25 Dec — short scan only.
 
 **Needs Vedant:** web page reads keep timing out on the permission prompt in these unattended runs (goatcounter and source sites). Allow the fetch tool or those domains for this task so runs can cite fresh sources and read metrics. Still open: post Dec 11 and Dec 18 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-24 (Thu) — Improve what exists: contextual links from the two landing pages
+
+**Planned re-check of the remove.bg shutdown page's credit/refund lines: not done.** The fetch agent's permission prompt timed out again (PROVENANCE_REQUIRED) for remove.bg/pricing, the Photoroom article and GoatCounter. The page still labels those lines as "reported" via Photoroom, so nothing was changed.
+
+**Updated (fallback: link/copy pass):**
+- https://hyphenatesi.com/peelo/ — FAQ "Can I use iPhone HEIC photos?" now links to the HEIC guide (Mac, Windows and iPhone steps). FAQ "What happened when remove.bg shut down?" now reads as past events and links to the shutdown page (credits, plans, API); JSON-LD text matched.
+- https://hyphenatesi.com/foreverqr/ — three FAQ answers now link to the matching guide: "stopped working after the free trial" → why-did-my-qr-code-stop-working; "Which file for printing" → flyer-qr-code; "Why doesn't the scanner open links" → check-qr-code-before-scanning.
+- Sitemap lastmods for both landing pages → 2026-12-24.
+- Found: every guide is already in every "More guides"/hub list (17–23 inbound links each), so list-style links are saturated; contextual links from the landing pages were the gap.
+- Left alone: peelo/LAUNCH.md still talks about the shutdown in future tense (internal launch plan, not linked); ForeverQR FAQ line "Ours will be a one-time purchase (coming soon)" (product/pricing statement, not mine to change).
+
+**Checks:** site_check OK (46 pages, 42 sitemap URLs); sitemaps parse. No JS changed. PRO_PRICE still "$19".
+
+**Metrics:** not read (GoatCounter fetch timed out again).
+
+**Next:** Fri 25 Dec — Christmas; short scan only, if fetching works. Mon — metrics + plan.
+
+**Needs Vedant:** same blocker as yesterday — allow page reads for this scheduled task (fetch permission prompts time out with nobody there), otherwise no metrics and no fresh sources. Still open: post Dec 11 and Dec 18 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
