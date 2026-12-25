@@ -803,3 +803,31 @@ Fri 25 Dec is Christmas: a short scan is enough; threads will be quiet.
 **Next:** Fri 25 Dec — Christmas; short scan only, if fetching works. Mon — metrics + plan.
 
 **Needs Vedant:** same blocker as yesterday — allow page reads for this scheduled task (fetch permission prompts time out with nobody there), otherwise no metrics and no fresh sources. Still open: post Dec 11 and Dec 18 threads 1–2, iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-25 (Fri) — Distribution + market scan (short, Christmas)
+
+**Metrics:** not read. GoatCounter fetch timed out on the permission prompt again (PROVENANCE_REQUIRED). Last known: 11–18 Dec 0 visits.
+
+**Threads (Vedant posts; nothing posted by the agent).** PRO_PRICE read from peelo/config.js today: "$19", 3 free batch photos. Threads 1–3 opened today via the fetch agent; Adobe 1654401 is a stored copy from 16 Dec. Re-check PRO_PRICE and each thread before posting.
+
+1. **Adobe Community 1654401 (Express remover made Premium)** — still the best fit. Copy from 16 Dec: 10 replies, latest 29 Nov; staff (Rose DV, 17 Nov, marked correct answer) still says "The experiences being tested are not necessarily permanent." Use the reply drafted on 18 Dec. https://community.adobe.com/questions-329/the-background-remover-has-been-made-premium-on-the-free-version-of-adobe-express-which-means-i-have-to-start-paying-for-it-why-1654401
+2. **Microsoft Tech Community, "What is the best photo background remover ai tool?"** (asked 21 Oct 2025, 8 replies, not marked solved; asker says free online tools gave poor edges and lost quality; visible reply suggests Krita + U²-Net/DeepLab masks): https://techcommunity.microsoft.com/discussions/windows10space/what-is-the-best-photo-background-remover-ai-tool/4463319
+   Suggested reply: "Disclosure: I made Peelo (https://hyphenatesi.com/peelo/), so I'm biased. If you'd like the Krita/U²-Net route without the setup: Peelo runs a larger model (IS-Net) right in your browser, nothing is uploaded, and it keeps the full resolution up to 16 MP, which addresses the quality-loss part. On edges, honestly: products, people and pets with a clear outline usually come out clean; fine flyaway hair and see-through things can still need a few seconds with the erase/restore brush."
+3. **Shopify Community, "How I make permeant QR Code for my Shopify website?"** (asked 19 Oct 2024, 3 replies, latest 11 Feb 2025, open; code stopped working after a few days; replies suggest Shopify's built-in QR tool and several generators, and one warns about free-period traps): https://community.shopify.com/t/how-i-make-permeant-qr-code-for-my-shopify-website/367657
+   Suggested reply: "Adding for anyone who lands here from search: the code most likely pointed at the generator's own short link, which got switched off when the free period ended. A static code has your store URL inside it, so there's nothing to switch off. I made ForeverQR (https://hyphenatesi.com/foreverqr/) for exactly this, free, no account, static only; Shopify's built-in QR tool mentioned above is a good option too. Either way, scan the downloaded code and check the preview shows your own domain. More on why codes stop working: https://hyphenatesi.com/foreverqr/why-did-my-qr-code-stop-working/"
+4. **Microsoft Tech Community, "Any simple way to remove background from image quickly?"** (asked 24 Sep 2025, 8 replies, marked Solved; lower priority, only if Vedant has time): https://techcommunity.microsoft.com/discussions/windows10space/any-simple-way-to-remove-background-from-image-quickly/4456511
+   Suggested reply: "Late, but for anyone doing this for work with lots of images: I made Peelo (https://hyphenatesi.com/peelo/), which runs in the browser with no upload and no account. Batch mode does 3 photos free at a time; unlimited batch is a one-time $19. How-to for several photos: https://hyphenatesi.com/peelo/bulk-background-remover/"
+- Skipped: Adobe 1472250 and 1220962 (closed to replies, 2023); Adobe 1219174 (Adobe Aero QR, moved, 2025); Square 770587 (closed). Adobe 1468437 was listed earlier.
+
+**Competitor moves:**
+- **remove.bg help pages now redirect to Canva:** www.remove.bg/help/a/where-are-my-credits returns HTTP 302 to canva.com/help/removebg-migrated-to-canva/. The Canva page itself could not be read (permission timeout), so its contents are unknown. Monday: try to read it; if it states credit/refund rules, it is a better source than Photoroom's summary for the shutdown page (Thursday's unfinished re-check).
+- Search results for "remove.bg alternative" still all vendor listicles (cutout.pro, pixelcut, notegpt, magichour, dev.to); nothing new from the big players found today.
+
+**Product/content ideas (ranked):**
+1. **Vedant posts thread 1 and 3** — both are people who hit the exact pain (lost free remover; QR code switched off). 10 minutes total.
+2. **Shutdown page source upgrade** to Canva's own migration page once it can be read (no feature needed).
+3. **HEIC input in Peelo** (still the top feature idea; needs approval).
+
+**Checks:** log-only change; site_check OK (46 pages, 42 sitemap URLs).
+
+**Needs Vedant:** allow page reads for this scheduled task (GoatCounter and canva.com timed out again; forum pages did load today). Still open: post threads (Dec 11, Dec 18, today's 1 and 3), iPhone Peelo fix (segment.js), $9 vs $19 decision.
