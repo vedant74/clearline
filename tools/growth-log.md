@@ -831,3 +831,25 @@ Fri 25 Dec is Christmas: a short scan is enough; threads will be quiet.
 **Checks:** log-only change; site_check OK (46 pages, 42 sitemap URLs).
 
 **Needs Vedant:** allow page reads for this scheduled task (GoatCounter and canva.com timed out again; forum pages did load today). Still open: post threads (Dec 11, Dec 18, today's 1 and 3), iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-28 (Mon) — Metrics + plan
+
+**Metrics (GoatCounter public dashboard, read with curl, which works; only the fetch agent times out):**
+- 21–27 Dec: 2 visits, both on / (homepage). 14–20 Dec: 2 visits (/peelo/remove-bg-shutting-down 1, /peelo 1). Events: none new.
+- Since 19 Oct: 99 visits (95 on 13 Dec, so +4 in two weeks). Top: / 34, /peelo 14; car photo, LinkedIn headshot and remove-bg-alternative 3 each; shutdown page, Amazon white bg, /foreverqr 2 each. Events all-time: batch-open 2, upgrade-click 2. No purchases seen.
+- Referrers/browsers/locations: the `load-widget?widget=N` endpoint answers but returns "Nothing to display" in the public view, so referrers are still unknown.
+- Read: 24 guides published since mid-Nov haven't moved organic traffic yet (~2 visits/week). Guides are a slow, long-term bet; the threads Vedant posts are the only short-term lever. Nothing is "growing" enough to name a winning page or query.
+
+**Quick fix (published):** https://hyphenatesi.com/ had no favicon (browsers' /favicon.ico was a 404, and Google takes the site icon from the homepage) and no social-preview tags, so a shared homepage link showed no image. Added /favicon.ico, /favicon.svg (an "H-" mark in the site's colours), /apple-touch-icon.png, and /og-image.png (1200×630, the homepage's own headline and one line per tool); plus og:type, og:site_name, og:image, twitter:card on /. The sitemap index's lastmods were stale (pages 16 Dec, Peelo 17 Dec, ForeverQR 16 Dec); they now match each child sitemap's newest entry. The homepage lastmod is today.
+- Also checked: no future-tense remove.bg shutdown wording is left in any published page, and the "2026" in titles/descriptions are all real dates (1 Dec 2026), so nothing goes stale on 1 Jan.
+- Tried: IndexNow ping (key file exists) — api.indexnow.org is blocked from this sandbox. Canva's remove.bg migration page — fetch timed out again.
+
+**This week's three target topics:**
+1. **Tue 29 Dec (Peelo): "Remove the background from a jewelry photo".** Why: a product-photo job with clear intent from Etsy/eBay/Depop sellers, and it isn't covered (the Etsy guide is general). It needs no outside numbers, so it doesn't depend on fetching working. Be honest: thin chains, gaps inside rings and shiny/see-through stones are where cutout models struggle, so show the erase/restore brush and the "shoot on plain light paper" tip. Don't claim results that weren't tested; if a test image is used, say what it was. Link from Etsy, eBay, Depop and make-background-transparent guides. Fallback if this is weaker than expected: "Facebook Marketplace listing photos", only if Facebook's help page can be opened.
+2. **Wed 30 Dec (ForeverQR): "QR codes for an Airbnb / vacation rental".** Why: hosts print Wi-Fi cards and house-guide signs that stay up for years, which is the strongest case for codes that don't expire. Angle: a Wi-Fi code embeds the password, so it must be reprinted when the password changes (say so plainly); a URL code that points at a house-guide doc you control keeps working while you edit the doc. Link to the Wi-Fi guide instead of repeating it. Make no claims about Airbnb's rules unless an Airbnb page is opened.
+3. **Thu 31 Dec (improve):** if fetching works, upgrade the shutdown page's credit/refund lines to Canva's own migration page and re-open the Bitly/Scanova/Keyence sources behind the flyer guide. Otherwise do a title/meta pass on the pages with repeat visits (car photo, LinkedIn headshot, remove-bg-alternative), checking each promise matches the page.
+Fri 1 Jan is New Year's Day: a short scan is enough.
+
+**Checks:** site_check OK (46 pages, 42 sitemap URLs); all four sitemaps parse; at 390 px the homepage has no horizontal scroll, no page errors and no 4xx; the new icon and image files serve with 200. No JS changed.
+
+**Needs Vedant:** (1) In Search Console, glance at Pages → Indexed: if most guides are "Discovered/Crawled – currently not indexed", that explains the flat traffic and changes the plan (fewer new guides, more links and outreach). (2) Allow page reads for this task (canva.com, source sites) and api.indexnow.org if you want the agent to ping Bing for new pages. Still open: post the Dec 11, Dec 18 and Dec 25 threads (1 and 3), iPhone Peelo fix (segment.js), $9 vs $19 decision.
