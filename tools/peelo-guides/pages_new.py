@@ -693,4 +693,64 @@ sources=[
 ],
 checked="22 December 2026",
 ),
+# ---------------------------------------------------------------------------------------------
+dict(
+slug="remove-background-jewelry-photo",
+title="Remove the Background From Jewelry Photos (Free) | Peelo",
+og_title="How to remove the background from a jewelry photo, chains and rings included",
+description="Thin chains, ring holes and shiny stones are where cutouts fail. How to shoot jewelry so the background comes off cleanly, and fix the rest by hand, free.",
+crumb="Jewelry photos",
+h1="How to remove the background from a jewelry photo",
+lede="Jewelry is one of the harder things to cut out. Pieces are small, chains are thin, rings have holes, and metal and stones reflect whatever is around them. Most of the work is done before you open any tool: shoot the piece so it's easy to separate, then use the right settings and a small brush for the rest. Here is what works in Peelo, and where it doesn't.",
+cta=dict(href="?bg=white&format=square&fill=80", label="Open with white, square, 80% fill", note="A starting point for a jewelry listing photo. Full resolution up to 16 MP; your photo isn't uploaded."),
+body="""
+<h2>Why jewelry is harder than most products</h2>
+<p>Peelo's AI looks at your photo at about 1024 pixels across, works out which part is the subject, and then applies that cutout to your full-resolution photo. A mug fills plenty of those pixels. A fine chain in a wide shot might be only a pixel or two wide at that size, so the AI can miss sections of it. Three other things trip up any background remover, ours included:</p>
+<ul>
+<li><strong>Holes:</strong> the middle of a ring, a hoop earring or a chain link should be see-through, and small gaps are easy to miss.</li>
+<li><strong>Reflections:</strong> polished silver can pick up the colour of the background, so its edge is hard to tell apart from the backdrop.</li>
+<li><strong>Clear stones and glass:</strong> they show the background through them, so they can come out patchy or partly missing.</li>
+</ul>
+
+<h2>Shoot it so the cutout is easy</h2>
+<ul>
+<li><strong>Fill the frame.</strong> Get close, or crop the photo to the piece before you add it. Because the AI works at a fixed size, cropping out empty background gives the chain more pixels, and the downloaded result is still full resolution.</li>
+<li><strong>Use a plain, matte backdrop that contrasts with the piece:</strong> white or light card for gold and dark stones, mid-grey or dark card for silver, diamonds and pearls. Avoid shiny or patterned surfaces.</li>
+<li><strong>Use soft, even light,</strong> such as a window on an overcast day, and skip the flash. Hard light makes strong shadows, and the AI may treat a dark shadow as part of the piece.</li>
+<li><strong>Lay chains out in a clear shape,</strong> not in a pile, so every part touches the background.</li>
+<li><strong>Leave a clear gap between separate pieces,</strong> or let them overlap clearly. Pieces that nearly touch are the hardest to separate cleanly.</li>
+</ul>
+
+<h2>Settings that matter for jewelry</h2>
+<p><strong>Keep main subject only.</strong> This option is on by default and is usually what you want: it keeps the largest piece and anything a reasonable size next to it, and removes small specks and leftover text from the background. With jewelry, the "specks" can be your product. A small stud next to a large necklace, or a row of several similar rings, can be treated as clutter and removed. If something goes missing, untick it.</p>
+<p><strong>Gaps inside rings and links.</strong> Peelo fills very small enclosed gaps on purpose, so solid products don't end up with speckled holes. On jewelry, that can leave a little of the old background inside a small loop or a tight link. Switch to <em>Refine edges</em>, choose <em>Erase</em>, turn the brush size down and paint over the gap.</p>
+<p><strong>Missing bits of chain.</strong> In <em>Refine edges</em>, choose <em>Restore</em> with a small brush and trace along the chain. It brings back the original pixels from your photo, so the restored part stays sharp.</p>
+<p><strong>Edge softness.</strong> Metal has crisp edges. If the outline looks blurry or has a faint halo, lower <em>Edge softness</em> a little and compare with the slider.</p>
+<p><strong>Try "Plain background" for a dark or gold piece on white paper.</strong> This method doesn't use the AI. It removes every pixel close to the backdrop's colour, one pixel at a time at full resolution, so it can keep a thin chain the AI missed. It needs an evenly lit backdrop, and it will also remove anything close to the backdrop's colour: white pearls, bright silver highlights, clear stones. Shadows can stay as faint grey patches. Try both methods and keep whichever looks better.</p>
+
+<h2>Which background to use</h2>
+<p>For a marketplace main photo, white is the safe choice: see our guides for <a href="../ebay-white-background-photos/">eBay</a> and <a href="../white-background-amazon-product-photo/">Amazon</a>, which have their own rules. Etsy allows any background, so a soft off-white or the warm grey swatch can suit handmade pieces (<a href="../remove-background-for-etsy/">Etsy listing photos</a>). For your own website or a mock-up, download a <a href="../make-background-transparent/">transparent PNG</a>.</p>
+<p>Small pieces look lost in a big empty square. With <em>Square, centred</em> framing, set <em>Subject fills</em> to around 80% so the piece is large in the thumbnail; Peelo adds the margin for you.</p>
+
+<h2>What Peelo won't do</h2>
+<p>It doesn't add a drop shadow or a mirror reflection under the piece, so a cutout on white can look like it's floating. Some sellers prefer a lightly styled photo for that reason. It doesn't retouch dust or scratches either, and it can't make stones sparkle more. That's a good thing for listings: the photo should show what the buyer will receive.</p>
+<p>The first run downloads the AI model once (about 91 MB), so start on Wi-Fi. To do several photos with the same settings, batch mode takes 3 at a time for free.</p>
+""",
+steps_title="How to cut out a jewelry photo with Peelo",
+steps=[
+"<strong>Crop the photo</strong> to the piece in your phone's or computer's photo app, leaving a small margin.",
+"<strong>Open <a href=\"../?bg=white&amp;format=square&amp;fill=80\">Peelo with white, square, 80% fill</a></strong> and add the photo. It's processed on your device.",
+"<strong>Check for missing pieces.</strong> If a stud or a small charm has disappeared, untick <em>Keep main subject only</em>.",
+"<strong>Zoom in on the edges</strong> with the before/after slider. In <em>Refine edges</em>, use a small <em>Restore</em> brush along chains and a small <em>Erase</em> brush inside ring holes and links.",
+"<strong>Download</strong> a JPG for a white listing photo, or a PNG if you need transparency.",
+],
+faqs=[
+("Why did part of my necklace chain disappear?", "Thin chains are only a pixel or two wide when the AI looks at the whole photo, so it can miss sections. Crop the photo closer to the piece before adding it, use a small Restore brush in Refine edges, or try the Plain background method if the chain contrasts with a plain backdrop."),
+("Why is there background left inside my ring?", "Peelo fills very small enclosed gaps so solid products don't get speckled holes, and a small ring hole can be filled the same way. Use Refine edges, choose Erase, turn the brush size down and paint over the gap."),
+("One of my earrings vanished. What happened?", "\"Keep main subject only\" removes small separate shapes that look like leftover specks or text. Untick it when you photograph several small pieces together."),
+("What backdrop is best for photographing jewelry?", "A plain, matte one that contrasts with the piece: light for gold and dark stones, mid-grey or dark for silver, diamonds and pearls. Soft, even light matters as much as the colour."),
+("Does Peelo add shadows or reflections?", "No. It removes the background and can place the piece on white, a colour, a blurred copy of the original or your own image, but it doesn't create shadows or reflections."),
+("Is my photo uploaded?", "No. Peelo runs in your browser on your own device, and the cutout is made from your original photo at full resolution, up to 16 MP."),
+],
+),
 ]

@@ -853,3 +853,22 @@ Fri 1 Jan is New Year's Day: a short scan is enough.
 **Checks:** site_check OK (46 pages, 42 sitemap URLs); all four sitemaps parse; at 390 px the homepage has no horizontal scroll, no page errors and no 4xx; the new icon and image files serve with 200. No JS changed.
 
 **Needs Vedant:** (1) In Search Console, glance at Pages → Indexed: if most guides are "Discovered/Crawled – currently not indexed", that explains the flat traffic and changes the plan (fewer new guides, more links and outreach). (2) Allow page reads for this task (canva.com, source sites) and api.indexnow.org if you want the agent to ping Bing for new pages. Still open: post the Dec 11, Dec 18 and Dec 25 threads (1 and 3), iPhone Peelo fix (segment.js), $9 vs $19 decision.
+
+## 2026-12-29 (Tue) — Peelo guide: jewelry photos
+
+**Published:** https://hyphenatesi.com/peelo/remove-background-jewelry-photo/ (target from Monday's plan: "remove background from jewelry photo").
+- Angle: why jewelry is hard (thin chains, ring holes, reflections, clear stones), how to shoot it, and the Peelo settings that matter. Every Peelo-behaviour claim was checked against the code, not guessed:
+  - The IS-Net mask is computed at 1024 px and applied to the full photo (segment.js `hq.size`), so cropping close before adding gives chains more pixels.
+  - "Keep main subject only" (`mainSubject`) keeps the largest region plus regions ≥8% of its area and drops rows of ≥3 similar-sized blobs as text, so a small stud or a row of rings can vanish. Page tells people to untick it.
+  - `fillUncertain` fills tiny enclosed holes (<0.05% of the mask), so a small ring hole can keep old background. Page says to erase with a small brush (min size 4).
+  - "Plain background" keys per pixel at full resolution against the border's median colour, so it can keep thin chains on even white paper but removes pearls/silver highlights close to the backdrop.
+- No external facts or sources on the page (none needed; marketplace rules are linked to our existing eBay/Amazon/Etsy guides). No test image was run, and the page claims no results.
+- Internal links: new page has related links to Etsy, eBay, make-transparent, bulk; Etsy, eBay, Depop and make-transparent now link to it (Etsy's jewellery bullet links inline too). Added to /peelo/ #guides, the homepage hub, and peelo/sitemap.xml; lastmods bumped for changed pages and both sitemap indexes.
+
+**Metrics:** not checked today (Monday's read: ~2 visits/week).
+
+**Checks:** site_check OK (47 pages, 43 sitemap URLs); sitemaps parse. No JS changed.
+
+**Backlog:** Wed 30 Dec ForeverQR "QR codes for an Airbnb / vacation rental" (per Monday's plan). Idea: a "gaps" or "keep small pieces" hint in the Peelo UI when mainSubject drops a region ≥0.5% of the largest (needs approval — touches segment.js logic).
+
+**Needs Vedant:** nothing new. Still open from Monday: Search Console indexed-pages glance; allow page reads (canva.com, api.indexnow.org); post the pending threads; iPhone Peelo fix; $9 vs $19 decision.

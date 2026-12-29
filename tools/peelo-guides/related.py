@@ -19,6 +19,7 @@ R = {
         ("bulk-background-remover", "do a whole catalogue with one set of settings"),
     ],
     "remove-background-for-etsy": [
+        ("remove-background-jewelry-photo", "rings, chains and earrings: holes, thin chains and missing pieces"),
         ("remove-background-shopify-product-photos", "square product images for your own store"),
         ("white-background-amazon-product-photo", "the stricter pure-white main image rules"),
         ("bulk-background-remover", "process a whole shop's photos in one run"),
@@ -72,6 +73,7 @@ R = {
         ("remove-background-car-photo", "windows, shadows and how many photos a car listing needs"),
     ],
     "make-background-transparent": [
+        ("remove-background-jewelry-photo", "jewelry, where thin chains and ring holes need care"),
         ("remove-white-background", "if your background is plain white"),
         ("transparent-background-logo", "if it's a logo or flat artwork"),
         ("canva-background-remover-free-alternative", "if you need the PNG for a Canva design"),
@@ -84,6 +86,7 @@ R = {
         ("make-background-transparent", "for photos with a busier background"),
     ],
     "ebay-white-background-photos": [
+        ("remove-background-jewelry-photo", "jewelry: thin chains, ring holes and small pieces"),
         ("white-background-amazon-product-photo", "Amazon's stricter pure-white main image rules"),
         ("bulk-background-remover", "a whole folder of listing photos, resized to 1600 px"),
         ("mercari-listing-photos-background", "if you crosslist to Mercari, where a blurred background may beat white"),
@@ -105,6 +108,7 @@ R = {
         ("remove-background-iphone-heic-photo", "if your iPhone photos won't open (HEIC)"),
     ],
     "depop-photo-background": [
+        ("remove-background-jewelry-photo", "if you sell jewelry: chains, rings and small pieces"),
         ("poshmark-cover-photo-background", "a 3:4 portrait cover for the same item on Poshmark"),
         ("mercari-listing-photos-background", "crosslisting to Mercari, where a blurred background may beat white"),
         ("bulk-background-remover", "the same background and square framing on several photos at once"),
@@ -127,5 +131,11 @@ R = {
         ("ebay-white-background-photos", "white listing photos for eBay once you have a JPG"),
         ("poshmark-cover-photo-background", "a 3:4 portrait cover for Poshmark"),
         ("bulk-background-remover", "several converted photos with one set of settings"),
+    ],
+    "remove-background-jewelry-photo": [
+        ("remove-background-for-etsy", "backgrounds and sizes for an Etsy shop"),
+        ("ebay-white-background-photos", "a white square listing photo for eBay"),
+        ("make-background-transparent", "a transparent PNG for your own site or a mock-up"),
+        ("bulk-background-remover", "several pieces with the same settings"),
     ],
 }

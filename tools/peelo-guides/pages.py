@@ -168,7 +168,7 @@ body="""
 <h2>Handmade products that need extra care</h2>
 <ul>
 <li><strong>Fuzzy or fibre items</strong> (knits, macramé, plush): the AI may soften the edges. Raise <em>Edge softness</em> a little for a natural look rather than a hard, cut-paper edge.</li>
-<li><strong>Jewellery with fine chains:</strong> thin chains can drop out. Use <em>Restore</em> with a small brush, or keep a lifestyle background for that photo.</li>
+<li><strong>Jewellery with fine chains:</strong> thin chains can drop out. Use <em>Restore</em> with a small brush, or keep a lifestyle background for that photo. More in <a href="../remove-background-jewelry-photo/">removing the background from jewelry photos</a>.</li>
 <li><strong>Glass and resin:</strong> transparent parts can disappear or keep bits of the old background. Check closely, or shoot on a plain contrasting backdrop.</li>
 <li><strong>Prints and flat art:</strong> you usually want a mock-up rather than a cut-out. Cut-outs are best for physical objects.</li>
 </ul>
