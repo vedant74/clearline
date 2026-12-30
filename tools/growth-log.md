@@ -872,3 +872,20 @@ Fri 1 Jan is New Year's Day: a short scan is enough.
 **Backlog:** Wed 30 Dec ForeverQR "QR codes for an Airbnb / vacation rental" (per Monday's plan). Idea: a "gaps" or "keep small pieces" hint in the Peelo UI when mainSubject drops a region ≥0.5% of the largest (needs approval — touches segment.js logic).
 
 **Needs Vedant:** nothing new. Still open from Monday: Search Console indexed-pages glance; allow page reads (canva.com, api.indexnow.org); post the pending threads; iPhone Peelo fix; $9 vs $19 decision.
+
+## 2026-12-30 (Wed) — ForeverQR guide: Airbnb / vacation rental QR codes
+
+**Published:** https://hyphenatesi.com/foreverqr/airbnb-qr-code/ — "Airbnb QR Codes: Wi-Fi, House Guide & Host Contact" (~930 words of body plus FAQ and sources). It covers three codes (Wi-Fi card, a house guide on a page the host controls, a text/call-the-host code), a table showing when each must be reprinted, what to keep off printed codes (door/lockbox codes, street-facing cards, trial short links), and size/placement. The CTA opens the generator with type=wifi and the caption "Scan for Wi-Fi".
+- **Sources opened today (fetch agent worked for airbnb.com):** Airbnb Help 1255 (house manual: "Only guests with a confirmed reservation can access your manual"; edited under Listing editor > Arrival guide), Airbnb Help 1926 (detailed check-in instructions shown "48 hours before check-in"), and the Airbnb Resource Center house-manual article (stored copy 25 Oct: "Include the wifi password first", laminated sign). The page makes no other Airbnb claims.
+- **Not re-opened:** Bitly/Scanova (permission timeout again). The page repeats only the 2 cm minimum and the 10:1 rule already published on other guides from those sources.
+- **Checked against code:** the printable sign is 6×8 in with a ~4.3 in code (app.js SIGN_*), the sign's second line shows "Network: <ssid>" for Wi-Fi, and the SMS type has a prefilled-message field (?type=sms preset tested: no page errors).
+- **Internal links:** homepage hub, ForeverQR guide list, "More guides" on all 17 other ForeverQR guides, Wi-Fi guide related list. The new page's own More guides list also includes the flyer guide. Sitemap: new URL plus lastmods for /foreverqr/, the Wi-Fi guide, /, and both sitemap indexes.
+
+**Checks:** site_check OK (48 pages, 44 sitemap URLs); sitemaps parse; no horizontal scroll at 390 px. No JS changed.
+
+**Metrics:** not read today (Monday: ~2 visits/week).
+
+**Next:** Thu 31 Dec: fetching airbnb.com worked today, so try canva.com's remove.bg migration page for the shutdown page's credit/refund lines; fallback is the title/meta pass from Monday's plan. Fri 1 Jan: short scan.
+**Idea:** an "Airbnb host kit" preset (Wi-Fi + house guide + SMS codes on one printable sheet). This is a feature, so it needs approval.
+
+**Needs Vedant:** nothing new. Still open: Search Console indexed-pages glance; allow page reads for bitly.com/scanova.io/canva.com; post the pending threads; iPhone Peelo fix; $9 vs $19 decision.
