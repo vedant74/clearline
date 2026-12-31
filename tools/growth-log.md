@@ -889,3 +889,22 @@ Fri 1 Jan is New Year's Day: a short scan is enough.
 **Idea:** an "Airbnb host kit" preset (Wi-Fi + house guide + SMS codes on one printable sheet). This is a feature, so it needs approval.
 
 **Needs Vedant:** nothing new. Still open: Search Console indexed-pages glance; allow page reads for bitly.com/scanova.io/canva.com; post the pending threads; iPhone Peelo fix; $9 vs $19 decision.
+
+## 2026-12-31 (Thu) — Improve what exists: related-guide links + title/meta audit
+
+**Planned source upgrade for the shutdown page (Canva's remove.bg migration page): not done.** The fetch agent's permission prompt timed out again (PROVENANCE_REQUIRED). The shutdown page still labels credit/refund lines as "reported" via Photoroom; unchanged.
+
+**Fallback 1: title/meta audit of all 44 indexable pages.** Every title is ≤60 and every description ≤155 characters (counted as characters, not bytes). For the three pages with repeat visits (car photo, LinkedIn headshot, remove-bg-alternative), each promise in the description is delivered on the page (windows/shadows/plates; square/400×400+; Peelo/Canva/Photoroom comparison). Nothing worth rewriting; changing working titles on pages that are just starting to get visits would be churn. All 7 pages that show "$19" match PRO_PRICE "$19" in peelo/config.js.
+
+**Fallback 2: closed related-guide gaps (published):**
+- QR code on a flyer is now in the Related guides of https://hyphenatesi.com/foreverqr/craft-fair-qr-code/, /church-bulletin-qr-code/, /real-estate-sign-qr-code/ and /event-check-in-qr-code/ (the to-do from 23 Dec).
+- https://hyphenatesi.com/peelo/remove-background-shopify-product-photos/ → jewelry guide; https://hyphenatesi.com/peelo/linkedin-headshot-background/ → iPhone HEIC guide (edited tools/peelo-guides/related.py and regenerated; only those two pages changed).
+- Sitemap lastmods for the 6 pages and both child sitemaps in the index → 2026-12-31.
+
+**Checks:** site_check OK (48 pages, 44 sitemap URLs); all four sitemaps parse; changed pages 200 with no horizontal scroll at 390 px. No JS changed.
+
+**Metrics:** not read today (Monday: ~2 visits/week).
+
+**Next:** Fri 1 Jan (New Year's Day): short scan. Mon 4 Jan: metrics + plan. If reads keep timing out, take the remove.bg/Canva source upgrade off the list.
+
+**Needs Vedant:** nothing new. Still open: Search Console indexed-pages glance; allow page reads for canva.com/bitly.com/scanova.io (the fetch agent's permission prompt can't be answered in unattended runs); post the pending threads; iPhone Peelo fix; $9 vs $19 decision.

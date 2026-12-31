@@ -28,6 +28,7 @@ R = {
         ("white-background-amazon-product-photo", "if you sell on Amazon too"),
         ("ebay-white-background-photos", "if you sell on eBay too"),
         ("remove-background-for-etsy", "if you sell on Etsy too"),
+        ("remove-background-jewelry-photo", "rings, chains and earrings, where cutouts most often go wrong"),
     ],
     "transparent-background-logo": [
         ("remove-white-background", "white backgrounds on scans and product shots too"),
@@ -49,6 +50,7 @@ R = {
         ("remove-background-full-resolution-free", "keep your headshot sharp"),
         ("make-background-transparent", "if you'd rather place it on your own background"),
         ("remove-bg-alternative", "how Peelo compares with Canva and Photoroom"),
+        ("remove-background-iphone-heic-photo", "if your iPhone selfie is a HEIC file that won't open"),
     ],
     "remove-background-pet-photo": [
         ("make-background-transparent", "transparent PNGs for stickers and gifts"),
