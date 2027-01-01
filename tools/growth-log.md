@@ -908,3 +908,36 @@ Fri 1 Jan is New Year's Day: a short scan is enough.
 **Next:** Fri 1 Jan (New Year's Day): short scan. Mon 4 Jan: metrics + plan. If reads keep timing out, take the remove.bg/Canva source upgrade off the list.
 
 **Needs Vedant:** nothing new. Still open: Search Console indexed-pages glance; allow page reads for canva.com/bitly.com/scanova.io (the fetch agent's permission prompt can't be answered in unattended runs); post the pending threads; iPhone Peelo fix; $9 vs $19 decision.
+
+## 2027-01-01 (Fri) — Distribution + market scan (short, New Year's Day)
+
+**Metrics (GoatCounter public dashboard via curl):** 28–31 Dec: 2 visits (/foreverqr 1, / 1). No new events. Flat, as Monday's read said.
+
+**Threads (Vedant posts; nothing posted by the agent).** All opened today via the fetch agent (1–3 live; 4–5 stored copies from Oct/Dec 2026, so re-check reply counts before posting). PRO_PRICE in peelo/config.js today: "$19"; re-check before posting.
+
+1. **Microsoft Tech Community, "What is the best image background remover app for PC?"** (asked 22 Sep 2026, 10 replies, not solved; wants "clean results without complicated steps", accurate edges, no quality loss; replies are mostly rembg/U²-Net CLI and some undisclosed app plugs): https://techcommunity.microsoft.com/discussions/windows10space/what-is-the-best-image-background-remover-app-for-pc/4558951
+   Suggested reply: "Disclosure: I made this one. If you want rembg-style results without installing Python: Peelo (https://hyphenatesi.com/peelo/) runs an IS-Net model in your browser, nothing is uploaded, no account, and it keeps full resolution up to 16 MP. Clear subjects (products, people, pets) usually come out clean; fine flyaway hair or glass can need a few seconds with the erase/restore brush."
+2. **Microsoft Tech Community, "How to easily delete background from image on a Windows PC?"** (asked 20 Sep 2026, 9 replies, latest 23 Sep, not solved; wants it "without spending too much time on manual editing"): https://techcommunity.microsoft.com/discussions/windows10space/how-to-easily-delete-background-from-image-on-a-windows-pc/4558321
+   Suggested reply: "Paint's built-in remover (mentioned above) is the quickest if it's good enough for your photo. If edges come out rough: I made Peelo (https://hyphenatesi.com/peelo/), free in the browser, no upload or signup; drop the photo in, download a transparent PNG or a JPG on white. For several photos at once, batch mode does 3 free: https://hyphenatesi.com/peelo/bulk-background-remover/"
+3. **Adobe Community, "Issue: Dynamic QR code tracking is gone"** (asked 26 Oct 2026, 46 replies, "Acknowledged", not solved; Manage QR Codes vanished from Express. Pinned staff reply: it was an experimental beta, no date or commitment; existing dynamic codes still redirect; destination changes by private message): https://community.adobe.com/bug-reports-328/issue-dynamic-qr-code-tracking-is-gone-1653146
+   Suggested reply: "For anyone printing new material while this is unresolved: a static QR code has your URL inside it, so it doesn't depend on any dashboard or beta staying around. The trade-off is you can't change the destination or track scans, so point it at a page you control (your own site or a doc) and update that page instead. I made ForeverQR (https://hyphenatesi.com/foreverqr/) for this, free and no account; any static generator works, just scan the download and check it shows your own URL, not a short link. Your existing Express codes still redirect per the pinned reply, so no need to reprint those yet."
+4. **Adobe Community, Firefly QR code "worked then but doesn't work now"** (asked 6 Mar 2026, 2 replies, open; "a lot of material has been printed with the code"; no resolution posted): https://community.adobe.com/bug-reports-403/i-created-a-qr-code-in-firefly-a-few-weeks-ago-which-worked-then-but-doesn-t-work-now-1552686
+   Suggested reply: "Late, but for anyone landing here: first check what the code actually contains. Scan it with a phone camera and look at the preview: if it's your own URL and that page changed (like the Instagram handle case above), fix the page; if it's a redirect/short link, the service behind it is the problem. For the reprint, a static code with your URL inside can't be switched off. I made ForeverQR (https://hyphenatesi.com/foreverqr/), free; walkthrough: https://hyphenatesi.com/foreverqr/why-did-my-qr-code-stop-working/"
+5. **Microsoft Tech Community, "How do I remove white background from image without quality loss?"** (asked 4 Aug 2026, 10 replies, marked Solved; lower priority): https://techcommunity.microsoft.com/discussions/windows10space/how-do-i-remove-white-background-from-image-without-quality-loss/4543815
+   Suggested reply: "Adding one for later readers, disclosure, I made it: Peelo (https://hyphenatesi.com/peelo/) has a 'Plain background' mode for photos on an even white backdrop; it keys at full resolution, so edges stay crisp, and it runs in the browser without uploading. Highlights very close to white can drop out, so check and restore with the brush."
+- Skipped: Adobe 1469246 (Mar 2025, about SVG download; old). All "remove.bg alternative" search results are still vendor listicles; no new Reddit threads surfaced (search can't filter to reddit reliably; allowed_domains got a proxy 400 today).
+
+**Competitor moves:**
+- Adobe Express dynamic QR: staff say Manage QR Codes was an experimental beta with no return date (thread 3). This supports the "static codes don't depend on a dashboard" angle; a ForeverQR guide on "Adobe Express QR code management gone" could be a Wednesday topic (only claims from the thread's staff reply).
+- remove.bg: SERPs are saturated with "remove.bg has shut down" listicles (lassocut, aitoolspolice, imagic-ai, techyorker, laptop251…). Competing there with more pages is low value; Peelo's shutdown page is enough.
+
+**Product/content ideas (ranked):**
+1. **Vedant posts threads 1 and 3** (10 minutes; both fresh-ish and unsolved).
+2. **ForeverQR guide: "Adobe Express QR code management disappeared — what to do"** (Wed 6 Jan candidate; source: the Adobe thread's pinned staff reply).
+3. **HEIC input in Peelo** (still the top feature idea; needs approval).
+
+**Checks:** log-only change; site_check run before push.
+
+**Next:** Mon 4 Jan — metrics + plan (consider idea 2 as the Wednesday topic).
+
+**Needs Vedant:** nothing new. Still open: Search Console indexed-pages glance; post pending threads; iPhone Peelo fix (segment.js); $9 vs $19 decision.
